@@ -1,0 +1,70 @@
+//By Rooxg
+"DeathmatchMusic.AlteredSelf"
+{
+	"Artist"		"ROOXG"
+	"Name"			"Altered Self"
+	"wave"			"#music/deathmatch/rooxg_altered_self_loop.ogg"
+	
+	"intro"			"DeathmatchMusic.AlteredSelfIntro"
+	"outro"			"DeathmatchMusic.AlteredSelfOutro"
+}
+//By Rooxg
+"DeathmatchMusic.AlteredSelfWaiting"
+{
+	"Artist"		"ROOXG"
+	"Name"			"Altered Self"
+	"wave"			"#music/deathmatch/rooxg_altered_self_waiting.ogg"
+}
+//By Rooxg
+"DeathmatchMusic.AlteredSelfIntro"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"#music/deathmatch/rooxg_altered_self_intro.ogg"
+}
+//By Rooxg
+"DeathmatchMusic.AlteredSelfOutro"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_140dB"
+	"wave"			"#music/deathmatch/rooxg_altered_self_outro.ogg"
+}
+//By LifeLikeMovie
+"DeathmatchMusic.ImDifferent"
+{
+	"Artist"		"LifeLikeMovie"
+	"Name"			"I'm Different"
+	"wave"			"#music/deathmatch/lifeLikeMovie_im_different_loop.ogg"
+
+	"intro"			"DeathmatchMusic.ImDifferentIntro"
+	"outro"			"DeathmatchMusic.ImDifferentOutro"
+}
+//By LifeLikeMovie
+"DeathmatchMusic.ImDifferentWaiting"
+{
+	"Artist"		"LifeLikeMovie"
+	"Name"			"I'm Different"
+	"wave"			"#music/deathmatch/lifeLikeMovie_im_different_waiting.ogg"
+}
+//By LifeLikeMovie
+"DeathmatchMusic.ImDifferentIntro"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"#music/deathmatch/lifeLikeMovie_im_different_intro.ogg"
+}
+//By LifeLikeMovie
+"DeathmatchMusic.ImDifferentOutro"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_140dB"
+	"wave"			"#music/deathmatch/lifeLikeMovie_im_different_outro.ogg"
+}

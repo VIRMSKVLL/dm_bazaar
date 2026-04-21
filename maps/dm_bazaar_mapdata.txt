@@ -1,0 +1,21 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"1"
+		{
+			"weaponname"	"TF_WEAPON_DYNAMITE_BUNDLE"
+			"Model"		""
+		}
+		"2"
+		{
+			"weaponname"	"TF_WEAPON_ASSAULTRIFLE"
+			"Model"		""
+		}
+		"3"
+		{
+			"weaponname"	"TF_WEAPON_RAILGUN"
+			"Model"		""
+		}
+	}
+}

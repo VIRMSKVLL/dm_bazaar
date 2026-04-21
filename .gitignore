@@ -1,0 +1,4 @@
+*.gz
+*.log
+*.cache
+.directory

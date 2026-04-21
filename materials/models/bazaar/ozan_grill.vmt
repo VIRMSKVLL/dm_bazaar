@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/bazaar/ozan_grill"
+	"$translucent" 1
+}

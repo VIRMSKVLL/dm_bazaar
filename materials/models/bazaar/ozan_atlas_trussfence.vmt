@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/bazaar/ozan_atlas_trussfence"
+	"$translucent" 1
+}

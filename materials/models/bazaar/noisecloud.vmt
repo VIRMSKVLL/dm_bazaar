@@ -1,0 +1,17 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "bazaar/noisecloud"
+	"$nodecal" 1
+	"$translucent" 1
+	"$enableshadows" 0
+	"$nofog" 1
+	"proxies"
+	{
+		"texturescroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" "0.02"
+			"texturescrollangle" "45.00"
+		}
+	}
+}

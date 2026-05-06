@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/bazaar/metal_rust_panels"
+	"$translucent" 1
+}

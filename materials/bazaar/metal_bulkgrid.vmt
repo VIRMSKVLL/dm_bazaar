@@ -2,4 +2,7 @@
 {
 	"$basetexture" "bazaar/metal_bulkgrid"
 	"$translucent" 1
+	"$alphatest" 1
+	"$alphatestreference" 0.5
+	"$allowalphatocoverage"	1
 }

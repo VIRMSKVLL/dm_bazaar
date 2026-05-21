@@ -1,5 +1,4 @@
 "VertexLitGeneric"
 {
 	"$basetexture" "models/bazaar/metal_rust_4"
-	"$translucent" 1
 }

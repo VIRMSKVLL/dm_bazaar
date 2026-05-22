@@ -1,10 +1,11 @@
-"vertexlitgeneric"
+"VertexLitGeneric"
 {
 	"$basetexture" "bazaar/noisecloud"
+	"$enableshadows" 0
+	"$nofog" 0
+	"fullbright" 1
 	"$nodecal" 1
 	"$translucent" 1
-	"$enableshadows" 0
-	"$nofog" 1
 	"proxies"
 	{
 		"texturescroll"

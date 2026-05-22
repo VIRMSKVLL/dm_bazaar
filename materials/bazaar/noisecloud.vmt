@@ -1,18 +1,16 @@
-"VertexLitGeneric"
+"vertexlitgeneric"
 {
 	"$basetexture" "bazaar/noisecloud"
 	"$enableshadows" 0
-	"$nofog" 1
+	"$nofog" 0
+	"fullbright" 1
 	"$nodecal" 1
 	"$translucent" 1
-	"$alphatest" 1
-	"$alphatestreference" 0.1
-	"$allowalphatocoverage" 1
-	"Proxies"
+	"proxies"
 	{
-		"TextureScroll"
+		"texturescroll"
 		{
-			"texturescrollvar" "$baseTextureTransform"
+			"texturescrollvar" "$basetexturetransform"
 			"texturescrollrate" "0.02"
 			"texturescrollangle" "45.00"
 		}

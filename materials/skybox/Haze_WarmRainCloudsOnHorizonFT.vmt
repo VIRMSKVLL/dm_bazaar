@@ -1,0 +1,8 @@
+"sky"
+{
+	"$nofog" "1"
+	"$ignorez" "1"
+	"%keywords" "skybox"
+	"$basetexture" "skybox/Haze_WarmRainCloudsOnHorizonFT"
+	"$hdrbasetexture" "skybox/Haze_WarmRainCloudsOnHorizonFT"
+}

@@ -1,5 +1,6 @@
 "LightmappedGeneric"
 {
 	"$basetexture" "bazaar/graffiti_gumptious"
+	"$decal" 1
 	"$translucent" 1
 }

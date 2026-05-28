@@ -17,5 +17,10 @@
 			"weaponname"	"TF_WEAPON_RAILGUN"
 			"Model"		""
 		}
+		"4"
+		{
+			"weaponname"	"baz_weapon_custom_1"
+			"Model"		""
+		}
 	}
 }

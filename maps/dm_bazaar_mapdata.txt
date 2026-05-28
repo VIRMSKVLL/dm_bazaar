@@ -19,7 +19,7 @@
 		}
 		"4"
 		{
-			"weaponname"	"baz_weapon_custom_1"
+			"weaponname"	"BAZ_WEAPON_JUMPER"
 			"Model"		""
 		}
 	}

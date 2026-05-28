@@ -2,7 +2,7 @@
 {
 	"Weapons"
 	{
-		"baz_weapon_custom_1"
+		"BAZ_WEAPON_JUMPER"
 		{
 			"weapon_class"		"tf_weapon_pipebomblauncher"
 			//This tells the game what to base the weapon off of
@@ -18,9 +18,9 @@
 				"ITEM_FLAG_NOITEMPICKUP" 	"1"
 					
 				// Attributes TF
-				"Damage"		"0"
-				"InstagibDamage"		"0"  // Even though you can't get other weapons in instagib, they still have damage numbers for it
-				"BlastJumpDamageForce"	"155"    // How much knockback the explosive does
+				"Damage"		"1"
+				"InstagibDamage"		"1"  // Even though you can't get other weapons in instagib, they still have damage numbers for it
+				"BlastJumpDamageForce"	"255"    // How much knockback the explosive does
 				"DamageRadius"		"124"		// Radius of the explosion
 				
 				"Range"			"0"
@@ -36,7 +36,7 @@
 				"TimeIdle"		"0.6"
 				"TimeIdleEmpty"		"0"
 				
-				"TimeReload"		"0.67" // Reload Time
+				"TimeReload"		"2" // Reload Time
 				
 				"DisableSecondaryAttack"	"0" // Allows self-det of the dynamite 
 				"CanSoftZoom" "0" // Disable Soft Zooming with Merc
@@ -44,22 +44,9 @@
 				"PickupMultiplier"	"1.7" // Multiples the Ammo Pickup Ratio from Ammo Boxes
 				"IgnoreAmmoRatios"	"1" // Disable use of Ammo Ratios for Spawners and Dropped Weapons
 				
-				"CanTranq"		"1" // Make it so the player hit by the explosion get tranqed
-				"TranqEffectDuration" "5" // How long Tranq Effect is active for
-				"SpeedReduction" "0.75" // How much the Tranq Effect reduces player speed to
-				
-				// Bomblets Attributes/Effects/Model
-				"DropBomblets"			"1"
-				"BombletAmount" 		"3"
-				"BombletDamage"			"10"
-				"BombletDamageRadius"	"124"
-				"BombletTimer"			"2"
-				"BombletModel"			"models/weapons/w_models/w_grenade_grenadelauncher.mdl"
-				"BombletParticleTrail"			"fuse_spark"
-				
 				// Projectile Related
 				"ProjectileType"	"projectile_pipe_remote"
-				"ProjectileSpeed"	"1200"
+				"ProjectileSpeed"	"1400"
 				"BrassModel"		"models/weapons/shells/shell_grenade.mdl"
 				"ProjectileModel"	"models/weapons/w_models/w_stickybomb.mdl"
 				"ExplodeOnImpact"	"1"

@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "1512"
+	"mapversion" "1514"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "1512"
+	"mapversion" "1514"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -108779,7 +108779,7 @@ entity
 	"classname" "info_overlay"
 	"angles" "0 180 0"
 	"BasisNormal" "-1 8.74228e-08 0"
-	"BasisOrigin" "-714 1003.06 161.678"
+	"BasisOrigin" "-624 1003.06 158.678"
 	"BasisU" "8.74228e-08 1 0"
 	"BasisV" "0 0 1"
 	"EndU" "1"
@@ -108794,7 +108794,7 @@ entity
 	"uv1" "133 89.5 0"
 	"uv2" "-133 89.5 0"
 	"uv3" "-133 -89.5 0"
-	"origin" "-714 1003.06 161.678"
+	"origin" "-624 1003.06 158.678"
 	editor
 	{
 		"color" "80 150 225"
@@ -108809,7 +108809,7 @@ entity
 	"classname" "info_overlay"
 	"angles" "0 180 0"
 	"BasisNormal" "-1 8.74228e-08 0"
-	"BasisOrigin" "-714 1018.06 161.678"
+	"BasisOrigin" "-624 1018.06 158.678"
 	"BasisU" "8.74228e-08 1 0"
 	"BasisV" "0 0 1"
 	"EndU" "1"
@@ -108824,7 +108824,7 @@ entity
 	"uv1" "133 89.5 0"
 	"uv2" "-133 89.5 0"
 	"uv3" "-133 -89.5 0"
-	"origin" "-714 1018.06 161.678"
+	"origin" "-624 1018.06 158.678"
 	editor
 	{
 		"color" "80 150 225"
@@ -178486,3933 +178486,3828 @@ entity
 		"logicalpos" "[0 -2768]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "397962"
+	"classname" "func_detail"
+	solid
 	{
-		"id" "397962"
-		"classname" "func_detail"
-		hidden
+		"id" "394811"
+		side
 		{
-			solid
+			"id" "53559"
+			"plane" "(87 -152 404.917) (87 -152 390) (-129 -152 390)"
+			vertices_plus
 			{
-				"id" "394811"
-				side
-				{
-					"id" "53559"
-					"plane" "(87 -152 404.917) (87 -152 390) (-129 -152 390)"
-					vertices_plus
-					{
-						"v" "87 -152 404.917"
-						"v" "87 -152 390"
-						"v" "-129 -152 390"
-						"v" "-129 -152 404.916"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 238.667] 0.15"
-					"vaxis" "[0 0 -1 651.448] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53558"
-					"plane" "(-129 -81.9074 481.207) (-129 -152 390) (87 -152 390)"
-					vertices_plus
-					{
-						"v" "-129 -81.9074 481.207"
-						"v" "-129 -152 390"
-						"v" "87 -152 390"
-						"v" "87 -81.9074 481.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 234.667] 0.15"
-					"vaxis" "[0 0 -1 136.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53557"
-					"plane" "(-129 -152 404.917) (-129 -152 390) (-129 -81.9086 481.208)"
-					vertices_plus
-					{
-						"v" "-129 -152 404.917"
-						"v" "-129 -152 390"
-						"v" "-129 -81.9086 481.208"
-						"v" "-129 -89.184 486.655"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 68] 0.15"
-					"vaxis" "[0 0 -1 172.368] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53556"
-					"plane" "(87 -81.9078 481.208) (87 -152 390) (87 -152 404.918)"
-					vertices_plus
-					{
-						"v" "87 -81.9078 481.208"
-						"v" "87 -152 390"
-						"v" "87 -152 404.918"
-						"v" "87 -89.1844 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 836] 0.15"
-					"vaxis" "[0 0 -1 172.37] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53555"
-					"plane" "(87 -89.1846 486.656) (87 -152 404.916) (-129 -152 404.916)"
-					vertices_plus
-					{
-						"v" "87 -89.1846 486.656"
-						"v" "87 -152 404.916"
-						"v" "-129 -152 404.916"
-						"v" "-129 -89.1847 486.656"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 44.372] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53554"
-					"plane" "(-129 -89.1842 486.656) (-129 -81.9081 481.208) (87 -81.9081 481.208)"
-					vertices_plus
-					{
-						"v" "-129 -89.1842 486.656"
-						"v" "-129 -81.9081 481.208"
-						"v" "87 -81.9081 481.208"
-						"v" "87 -89.1842 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 -1 0 -546.054] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
+				"v" "87 -152 404.917"
+				"v" "87 -152 390"
+				"v" "-129 -152 390"
+				"v" "-129 -152 404.916"
 			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 238.667] 0.15"
+			"vaxis" "[0 0 -1 651.448] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
 		}
-		hidden
+		side
 		{
-			solid
+			"id" "53558"
+			"plane" "(-129 -81.9074 481.207) (-129 -152 390) (87 -152 390)"
+			vertices_plus
 			{
-				"id" "397534"
-				side
-				{
-					"id" "53565"
-					"plane" "(327 -152 404.917) (327 -152 390) (111 -152 390)"
-					vertices_plus
-					{
-						"v" "327 -152 404.917"
-						"v" "327 -152 390"
-						"v" "111 -152 390"
-						"v" "111 -152 404.916"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 814.667] 0.15"
-					"vaxis" "[0 0 -1 651.448] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53564"
-					"plane" "(111 -81.9074 481.207) (111 -152 390) (327 -152 390)"
-					vertices_plus
-					{
-						"v" "111 -81.9074 481.207"
-						"v" "111 -152 390"
-						"v" "327 -152 390"
-						"v" "327 -81.9074 481.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 810.667] 0.15"
-					"vaxis" "[0 0 -1 136.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53563"
-					"plane" "(111 -152 404.917) (111 -152 390) (111 -81.9086 481.208)"
-					vertices_plus
-					{
-						"v" "111 -152 404.917"
-						"v" "111 -152 390"
-						"v" "111 -81.9086 481.208"
-						"v" "111 -89.184 486.655"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 68] 0.15"
-					"vaxis" "[0 0 -1 172.368] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53562"
-					"plane" "(327 -81.9078 481.208) (327 -152 390) (327 -152 404.918)"
-					vertices_plus
-					{
-						"v" "327 -81.9078 481.208"
-						"v" "327 -152 390"
-						"v" "327 -152 404.918"
-						"v" "327 -89.1844 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 836] 0.15"
-					"vaxis" "[0 0 -1 172.37] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53561"
-					"plane" "(327 -89.1846 486.656) (327 -152 404.916) (111 -152 404.916)"
-					vertices_plus
-					{
-						"v" "327 -89.1846 486.656"
-						"v" "327 -152 404.916"
-						"v" "111 -152 404.916"
-						"v" "111 -89.1847 486.656"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 -50.667] 0.15"
-					"vaxis" "[0 0 -1 44.372] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53560"
-					"plane" "(111 -89.1842 486.656) (111 -81.9081 481.208) (327 -81.9081 481.208)"
-					vertices_plus
-					{
-						"v" "111 -89.1842 486.656"
-						"v" "111 -81.9081 481.208"
-						"v" "327 -81.9081 481.208"
-						"v" "327 -89.1842 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -562.667] 0.15"
-					"vaxis" "[0 -1 0 -546.054] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
+				"v" "-129 -81.9074 481.207"
+				"v" "-129 -152 390"
+				"v" "87 -152 390"
+				"v" "87 -81.9074 481.207"
 			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 234.667] 0.15"
+			"vaxis" "[0 0 -1 136.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
 		}
-		hidden
+		side
 		{
-			solid
+			"id" "53557"
+			"plane" "(-129 -152 404.917) (-129 -152 390) (-129 -81.9086 481.208)"
+			vertices_plus
 			{
-				"id" "397562"
-				side
-				{
-					"id" "53571"
-					"plane" "(567 -152 404.917) (567 -152 390) (351 -152 390)"
-					vertices_plus
-					{
-						"v" "567 -152 404.917"
-						"v" "567 -152 390"
-						"v" "351 -152 390"
-						"v" "351 -152 404.916"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 366.667] 0.15"
-					"vaxis" "[0 0 -1 651.448] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53570"
-					"plane" "(351 -81.9074 481.207) (351 -152 390) (567 -152 390)"
-					vertices_plus
-					{
-						"v" "351 -81.9074 481.207"
-						"v" "351 -152 390"
-						"v" "567 -152 390"
-						"v" "567 -81.9074 481.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 362.667] 0.15"
-					"vaxis" "[0 0 -1 136.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53569"
-					"plane" "(351 -152 404.917) (351 -152 390) (351 -81.9086 481.208)"
-					vertices_plus
-					{
-						"v" "351 -152 404.917"
-						"v" "351 -152 390"
-						"v" "351 -81.9086 481.208"
-						"v" "351 -89.184 486.655"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 68] 0.15"
-					"vaxis" "[0 0 -1 172.368] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53568"
-					"plane" "(567 -81.9078 481.208) (567 -152 390) (567 -152 404.918)"
-					vertices_plus
-					{
-						"v" "567 -81.9078 481.208"
-						"v" "567 -152 390"
-						"v" "567 -152 404.918"
-						"v" "567 -89.1844 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 836] 0.15"
-					"vaxis" "[0 0 -1 172.37] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53567"
-					"plane" "(567 -89.1846 486.656) (567 -152 404.916) (351 -152 404.916)"
-					vertices_plus
-					{
-						"v" "567 -89.1846 486.656"
-						"v" "567 -152 404.916"
-						"v" "351 -152 404.916"
-						"v" "351 -89.1847 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -114.667] 0.15"
-					"vaxis" "[0 0 -1 172.372] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53566"
-					"plane" "(351 -89.1842 486.656) (351 -81.9081 481.208) (567 -81.9081 481.208)"
-					vertices_plus
-					{
-						"v" "351 -89.1842 486.656"
-						"v" "351 -81.9081 481.208"
-						"v" "567 -81.9081 481.208"
-						"v" "567 -89.1842 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -114.667] 0.15"
-					"vaxis" "[0 -1 0 -546.054] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
+				"v" "-129 -152 404.917"
+				"v" "-129 -152 390"
+				"v" "-129 -81.9086 481.208"
+				"v" "-129 -89.184 486.655"
 			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 68] 0.15"
+			"vaxis" "[0 0 -1 172.368] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
 		}
-		hidden
+		side
 		{
-			solid
+			"id" "53556"
+			"plane" "(87 -81.9078 481.208) (87 -152 390) (87 -152 404.918)"
+			vertices_plus
 			{
-				"id" "397573"
-				side
-				{
-					"id" "53577"
-					"plane" "(807 -152 404.917) (807 -152 390) (591 -152 390)"
-					vertices_plus
-					{
-						"v" "807 -152 404.917"
-						"v" "807 -152 390"
-						"v" "591 -152 390"
-						"v" "591 -152 404.916"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 942.667] 0.15"
-					"vaxis" "[0 0 -1 651.448] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53576"
-					"plane" "(591 -81.9074 481.207) (591 -152 390) (807 -152 390)"
-					vertices_plus
-					{
-						"v" "591 -81.9074 481.207"
-						"v" "591 -152 390"
-						"v" "807 -152 390"
-						"v" "807 -81.9074 481.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 938.667] 0.15"
-					"vaxis" "[0 0 -1 136.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53575"
-					"plane" "(591 -152 404.917) (591 -152 390) (591 -81.9086 481.208)"
-					vertices_plus
-					{
-						"v" "591 -152 404.917"
-						"v" "591 -152 390"
-						"v" "591 -81.9086 481.208"
-						"v" "591 -89.184 486.655"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 68] 0.15"
-					"vaxis" "[0 0 -1 172.368] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53574"
-					"plane" "(807 -81.9078 481.208) (807 -152 390) (807 -152 404.918)"
-					vertices_plus
-					{
-						"v" "807 -81.9078 481.208"
-						"v" "807 -152 390"
-						"v" "807 -152 404.918"
-						"v" "807 -89.1844 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 836] 0.15"
-					"vaxis" "[0 0 -1 172.37] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53573"
-					"plane" "(807 -89.1846 486.656) (807 -152 404.916) (591 -152 404.916)"
-					vertices_plus
-					{
-						"v" "807 -89.1846 486.656"
-						"v" "807 -152 404.916"
-						"v" "591 -152 404.916"
-						"v" "591 -89.1847 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -690.667] 0.15"
-					"vaxis" "[0 0 -1 172.372] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53572"
-					"plane" "(591 -89.1842 486.656) (591 -81.9081 481.208) (807 -81.9081 481.208)"
-					vertices_plus
-					{
-						"v" "591 -89.1842 486.656"
-						"v" "591 -81.9081 481.208"
-						"v" "807 -81.9081 481.208"
-						"v" "807 -89.1842 486.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -690.667] 0.15"
-					"vaxis" "[0 -1 0 -546.054] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
+				"v" "87 -81.9078 481.208"
+				"v" "87 -152 390"
+				"v" "87 -152 404.918"
+				"v" "87 -89.1844 486.656"
 			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 836] 0.15"
+			"vaxis" "[0 0 -1 172.37] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
 		}
-		hidden
+		side
 		{
-			solid
+			"id" "53555"
+			"plane" "(87 -89.1846 486.656) (87 -152 404.916) (-129 -152 404.916)"
+			vertices_plus
 			{
-				"id" "397575"
-				side
-				{
-					"id" "53583"
-					"plane" "(591 -32 547) (591 -44 547) (807 -44 547)"
-					vertices_plus
-					{
-						"v" "591 -32 547"
-						"v" "591 -44 547"
-						"v" "807 -44 547"
-						"v" "807 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -868] 0.15"
-					"vaxis" "[0 -1 0 -213.333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53582"
-					"plane" "(807 -32 547) (807 38.0926 638.207) (591 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "807 -32 547"
-						"v" "807 38.0926 638.207"
-						"v" "591 38.0926 638.207"
-						"v" "591 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 86.4516] 0.155"
-					"vaxis" "[0 0 -1 21.4648] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53581"
-					"plane" "(591 38.0926 638.207) (591 30.816 643.655) (591 -44 547)"
-					vertices_plus
-					{
-						"v" "591 38.0926 638.207"
-						"v" "591 30.816 643.655"
-						"v" "591 -44 547"
-						"v" "591 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 -732] 0.15"
-					"vaxis" "[0 0 -1 195.035] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53580"
-					"plane" "(807 -44 547) (807 30.8156 643.656) (807 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "807 -44 547"
-						"v" "807 30.8156 643.656"
-						"v" "807 38.0926 638.207"
-						"v" "807 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 36] 0.15"
-					"vaxis" "[0 0 -1 195.037] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53579"
-					"plane" "(591 -44 547) (591 30.816 643.655) (807 30.8156 643.656)"
-					vertices_plus
-					{
-						"v" "591 -44 547"
-						"v" "591 30.816 643.655"
-						"v" "807 30.8156 643.656"
-						"v" "807 -44 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -690.667] 0.15"
-					"vaxis" "[0 0 -1 195.039] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53578"
-					"plane" "(807 38.0926 638.207) (807 30.8156 643.656) (591 30.816 643.655)"
-					vertices_plus
-					{
-						"v" "807 38.0926 638.207"
-						"v" "807 30.8156 643.656"
-						"v" "591 30.816 643.655"
-						"v" "591 38.0926 638.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -690.667] 0.15"
-					"vaxis" "[0 -1 0 253.946] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
+				"v" "87 -89.1846 486.656"
+				"v" "87 -152 404.916"
+				"v" "-129 -152 404.916"
+				"v" "-129 -89.1847 486.656"
 			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 44.372] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
 		}
-		hidden
+		side
 		{
-			solid
+			"id" "53554"
+			"plane" "(-129 -89.1842 486.656) (-129 -81.9081 481.208) (87 -81.9081 481.208)"
+			vertices_plus
 			{
-				"id" "397561"
-				side
-				{
-					"id" "53589"
-					"plane" "(351 -32 547) (351 -44 547) (567 -44 547)"
-					vertices_plus
-					{
-						"v" "351 -32 547"
-						"v" "351 -44 547"
-						"v" "567 -44 547"
-						"v" "567 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -292] 0.15"
-					"vaxis" "[0 -1 0 -213.333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53588"
-					"plane" "(567 -32 547) (567 38.0926 638.207) (351 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "567 -32 547"
-						"v" "567 38.0926 638.207"
-						"v" "351 38.0926 638.207"
-						"v" "351 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 586.065] 0.155"
-					"vaxis" "[0 0 -1 21.4648] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53587"
-					"plane" "(351 38.0926 638.207) (351 30.816 643.655) (351 -44 547)"
-					vertices_plus
-					{
-						"v" "351 38.0926 638.207"
-						"v" "351 30.816 643.655"
-						"v" "351 -44 547"
-						"v" "351 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 -732] 0.15"
-					"vaxis" "[0 0 -1 195.035] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53586"
-					"plane" "(567 -44 547) (567 30.8156 643.656) (567 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "567 -44 547"
-						"v" "567 30.8156 643.656"
-						"v" "567 38.0926 638.207"
-						"v" "567 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 36] 0.15"
-					"vaxis" "[0 0 -1 195.037] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53585"
-					"plane" "(351 -44 547) (351 30.816 643.655) (567 30.8156 643.656)"
-					vertices_plus
-					{
-						"v" "351 -44 547"
-						"v" "351 30.816 643.655"
-						"v" "567 30.8156 643.656"
-						"v" "567 -44 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -114.667] 0.15"
-					"vaxis" "[0 0 -1 195.039] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53584"
-					"plane" "(567 38.0926 638.207) (567 30.8156 643.656) (351 30.816 643.655)"
-					vertices_plus
-					{
-						"v" "567 38.0926 638.207"
-						"v" "567 30.8156 643.656"
-						"v" "351 30.816 643.655"
-						"v" "351 38.0926 638.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -114.667] 0.15"
-					"vaxis" "[0 -1 0 253.946] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
+				"v" "-129 -89.1842 486.656"
+				"v" "-129 -81.9081 481.208"
+				"v" "87 -81.9081 481.208"
+				"v" "87 -89.1842 486.656"
 			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "396982"
-				side
-				{
-					"id" "53595"
-					"plane" "(-129 -32 547) (-129 -44 547) (87 -44 547)"
-					vertices_plus
-					{
-						"v" "-129 -32 547"
-						"v" "-129 -44 547"
-						"v" "87 -44 547"
-						"v" "87 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 860] 0.15"
-					"vaxis" "[0 -1 0 -213.333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53594"
-					"plane" "(87 -32 547) (87 38.0926 638.207) (-129 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "87 -32 547"
-						"v" "87 38.0926 638.207"
-						"v" "-129 38.0926 638.207"
-						"v" "-129 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 561.291] 0.155"
-					"vaxis" "[0 0 -1 21.4648] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53593"
-					"plane" "(-129 38.0926 638.207) (-129 30.816 643.655) (-129 -44 547)"
-					vertices_plus
-					{
-						"v" "-129 38.0926 638.207"
-						"v" "-129 30.816 643.655"
-						"v" "-129 -44 547"
-						"v" "-129 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 -732] 0.15"
-					"vaxis" "[0 0 -1 195.035] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53592"
-					"plane" "(87 -44 547) (87 30.8156 643.656) (87 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "87 -44 547"
-						"v" "87 30.8156 643.656"
-						"v" "87 38.0926 638.207"
-						"v" "87 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 36] 0.15"
-					"vaxis" "[0 0 -1 195.037] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53591"
-					"plane" "(-129 -44 547) (-129 30.816 643.655) (87 30.8156 643.656)"
-					vertices_plus
-					{
-						"v" "-129 -44 547"
-						"v" "-129 30.816 643.655"
-						"v" "87 30.8156 643.656"
-						"v" "87 -44 547"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 3.039] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53590"
-					"plane" "(87 38.0926 638.207) (87 30.8156 643.656) (-129 30.816 643.655)"
-					vertices_plus
-					{
-						"v" "87 38.0926 638.207"
-						"v" "87 30.8156 643.656"
-						"v" "-129 30.816 643.655"
-						"v" "-129 38.0926 638.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 -1 0 253.946] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "394809"
-				side
-				{
-					"id" "53601"
-					"plane" "(87 -152 701) (-129 -152 701) (-129 74 701)"
-					vertices_plus
-					{
-						"v" "87 -152 701"
-						"v" "-129 -152 701"
-						"v" "-129 74 701"
-						"v" "87 74 701"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1404] 0.15"
-					"vaxis" "[1 0 0 -320] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53600"
-					"plane" "(-129 -152 404.917) (-129 -152 701) (87 -152 701)"
-					vertices_plus
-					{
-						"v" "-129 -152 404.917"
-						"v" "-129 -152 701"
-						"v" "87 -152 701"
-						"v" "87 -152 404.917"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 244] 0.25"
-					"vaxis" "[0 0 -1 32] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53599"
-					"plane" "(-129 74 701) (-129 -152 701) (-129 -152 404.919)"
-					vertices_plus
-					{
-						"v" "-129 74 701"
-						"v" "-129 -152 701"
-						"v" "-129 -152 404.919"
-						"v" "-129 74 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1092] 0.25"
-					"vaxis" "[0 0 -1 32] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53598"
-					"plane" "(87 -152 404.916) (87 -152 701) (87 74 701)"
-					vertices_plus
-					{
-						"v" "87 -152 404.916"
-						"v" "87 -152 701"
-						"v" "87 74 701"
-						"v" "87 74 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 836] 0.25"
-					"vaxis" "[0 0 -1 -96] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53597"
-					"plane" "(87 74 699) (87 74 701) (-129 74 701)"
-					vertices_plus
-					{
-						"v" "87 74 699"
-						"v" "87 74 701"
-						"v" "-129 74 701"
-						"v" "-129 74 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 8] 0.25"
-					"vaxis" "[0 0 -1 8] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53596"
-					"plane" "(-129 -152 404.914) (87 -152 404.914) (87 74 699)"
-					vertices_plus
-					{
-						"v" "-129 -152 404.914"
-						"v" "87 -152 404.914"
-						"v" "87 74 699"
-						"v" "-129 74 699"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 178.739] 1.15"
-					"vaxis" "[0 0 -1 238] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397514"
-				side
-				{
-					"id" "53607"
-					"plane" "(327 -152 705) (111 -152 705) (111 74 705)"
-					vertices_plus
-					{
-						"v" "327 -152 705"
-						"v" "111 -152 705"
-						"v" "111 74 705"
-						"v" "327 74 705"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1404] 0.15"
-					"vaxis" "[1 0 0 -1920] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53606"
-					"plane" "(111 -152 408.917) (111 -152 705) (327 -152 705)"
-					vertices_plus
-					{
-						"v" "111 -152 408.917"
-						"v" "111 -152 705"
-						"v" "327 -152 705"
-						"v" "327 -152 408.917"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 1204] 0.25"
-					"vaxis" "[0 0 -1 48] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53605"
-					"plane" "(111 74 705) (111 -152 705) (111 -152 408.919)"
-					vertices_plus
-					{
-						"v" "111 74 705"
-						"v" "111 -152 705"
-						"v" "111 -152 408.919"
-						"v" "111 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1092] 0.25"
-					"vaxis" "[0 0 -1 48] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53604"
-					"plane" "(327 -152 408.916) (327 -152 705) (327 74 705)"
-					vertices_plus
-					{
-						"v" "327 -152 408.916"
-						"v" "327 -152 705"
-						"v" "327 74 705"
-						"v" "327 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 836] 0.25"
-					"vaxis" "[0 0 -1 -80] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53603"
-					"plane" "(327 74 703) (327 74 705) (111 74 705)"
-					vertices_plus
-					{
-						"v" "327 74 703"
-						"v" "327 74 705"
-						"v" "111 74 705"
-						"v" "111 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 -952] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53602"
-					"plane" "(111 -152 408.914) (327 -152 408.914) (327 74 703)"
-					vertices_plus
-					{
-						"v" "111 -152 408.914"
-						"v" "327 -152 408.914"
-						"v" "327 74 703"
-						"v" "111 74 703"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 -29.9566] 1.15"
-					"vaxis" "[0 0 -1 245.273] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397563"
-				side
-				{
-					"id" "53613"
-					"plane" "(567 -152 705) (351 -152 705) (351 74 705)"
-					vertices_plus
-					{
-						"v" "567 -152 705"
-						"v" "351 -152 705"
-						"v" "351 74 705"
-						"v" "567 74 705"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1404] 0.15"
-					"vaxis" "[1 0 0 -1472] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53612"
-					"plane" "(351 -152 408.917) (351 -152 705) (567 -152 705)"
-					vertices_plus
-					{
-						"v" "351 -152 408.917"
-						"v" "351 -152 705"
-						"v" "567 -152 705"
-						"v" "567 -152 408.917"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 116] 0.25"
-					"vaxis" "[0 0 -1 48] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53611"
-					"plane" "(351 74 705) (351 -152 705) (351 -152 408.919)"
-					vertices_plus
-					{
-						"v" "351 74 705"
-						"v" "351 -152 705"
-						"v" "351 -152 408.919"
-						"v" "351 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1092] 0.25"
-					"vaxis" "[0 0 -1 48] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53610"
-					"plane" "(567 -152 408.916) (567 -152 705) (567 74 705)"
-					vertices_plus
-					{
-						"v" "567 -152 408.916"
-						"v" "567 -152 705"
-						"v" "567 74 705"
-						"v" "567 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 836] 0.25"
-					"vaxis" "[0 0 -1 -80] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53609"
-					"plane" "(567 74 703) (567 74 705) (351 74 705)"
-					vertices_plus
-					{
-						"v" "567 74 703"
-						"v" "567 74 705"
-						"v" "351 74 705"
-						"v" "351 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 -1912] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53608"
-					"plane" "(351 -152 408.914) (567 -152 408.914) (567 74 703)"
-					vertices_plus
-					{
-						"v" "351 -152 408.914"
-						"v" "567 -152 408.914"
-						"v" "567 74 703"
-						"v" "351 74 703"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 -238.652] 1.15"
-					"vaxis" "[0 0 -1 245.273] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397574"
-				side
-				{
-					"id" "53619"
-					"plane" "(807 -152 705) (591 -152 705) (591 74 705)"
-					vertices_plus
-					{
-						"v" "807 -152 705"
-						"v" "591 -152 705"
-						"v" "591 74 705"
-						"v" "807 74 705"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1404] 0.15"
-					"vaxis" "[1 0 0 -1024] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53618"
-					"plane" "(591 -152 408.917) (591 -152 705) (807 -152 705)"
-					vertices_plus
-					{
-						"v" "591 -152 408.917"
-						"v" "591 -152 705"
-						"v" "807 -152 705"
-						"v" "807 -152 408.917"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 1076] 0.25"
-					"vaxis" "[0 0 -1 48] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53617"
-					"plane" "(591 74 705) (591 -152 705) (591 -152 408.919)"
-					vertices_plus
-					{
-						"v" "591 74 705"
-						"v" "591 -152 705"
-						"v" "591 -152 408.919"
-						"v" "591 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1092] 0.25"
-					"vaxis" "[0 0 -1 48] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53616"
-					"plane" "(807 -152 408.916) (807 -152 705) (807 74 705)"
-					vertices_plus
-					{
-						"v" "807 -152 408.916"
-						"v" "807 -152 705"
-						"v" "807 74 705"
-						"v" "807 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 836] 0.25"
-					"vaxis" "[0 0 -1 -80] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53615"
-					"plane" "(807 74 703) (807 74 705) (591 74 705)"
-					vertices_plus
-					{
-						"v" "807 74 703"
-						"v" "807 74 705"
-						"v" "591 74 705"
-						"v" "591 74 703"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 -824] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53614"
-					"plane" "(591 -152 408.914) (807 -152 408.914) (807 74 703)"
-					vertices_plus
-					{
-						"v" "591 -152 408.914"
-						"v" "807 -152 408.914"
-						"v" "807 74 703"
-						"v" "591 74 703"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 -191.348] 1.15"
-					"vaxis" "[0 0 -1 245.273] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "386646"
-				side
-				{
-					"id" "53624"
-					"plane" "(820 99 700) (820 -140 700) (807 -140 700)"
-					vertices_plus
-					{
-						"v" "820 99 700"
-						"v" "820 -140 700"
-						"v" "807 -140 700"
-						"v" "807 99 700"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1324] 0.15"
-					"vaxis" "[1 0 0 -416] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53623"
-					"plane" "(820 -140 389) (807 -140 389) (807 -140 700)"
-					vertices_plus
-					{
-						"v" "820 -140 389"
-						"v" "807 -140 389"
-						"v" "807 -140 700"
-						"v" "820 -140 700"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 1940] 0.25"
-					"vaxis" "[0 0 -1 28] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53622"
-					"plane" "(820 99 700) (807 99 700) (807 -140 389)"
-					vertices_plus
-					{
-						"v" "820 99 700"
-						"v" "807 99 700"
-						"v" "807 -140 389"
-						"v" "820 -140 389"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 1936] 0.25"
-					"vaxis" "[0 0 -1 28] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53621"
-					"plane" "(807 -140 389) (807 99 700) (807 -140 700)"
-					vertices_plus
-					{
-						"v" "807 -140 389"
-						"v" "807 99 700"
-						"v" "807 -140 700"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1044] 0.25"
-					"vaxis" "[0 0 -1 28] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53620"
-					"plane" "(820 -140 700) (820 99 700) (820 -140 389)"
-					vertices_plus
-					{
-						"v" "820 -140 700"
-						"v" "820 99 700"
-						"v" "820 -140 389"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 788] 0.25"
-					"vaxis" "[0 0 -1 -100] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397576"
-				side
-				{
-					"id" "53629"
-					"plane" "(591 99 699) (591 -140 699) (567 -140 699)"
-					vertices_plus
-					{
-						"v" "591 99 699"
-						"v" "591 -140 699"
-						"v" "567 -140 699"
-						"v" "567 99 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1324] 0.15"
-					"vaxis" "[1 0 0 -944] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53628"
-					"plane" "(591 -140 388) (567 -140 388) (567 -140 699)"
-					vertices_plus
-					{
-						"v" "591 -140 388"
-						"v" "567 -140 388"
-						"v" "567 -140 699"
-						"v" "591 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 1028] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53627"
-					"plane" "(591 99 699) (567 99 699) (567 -140 388)"
-					vertices_plus
-					{
-						"v" "591 99 699"
-						"v" "567 99 699"
-						"v" "567 -140 388"
-						"v" "591 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 1024] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53626"
-					"plane" "(567 -140 388) (567 99 699) (567 -140 699)"
-					vertices_plus
-					{
-						"v" "567 -140 388"
-						"v" "567 99 699"
-						"v" "567 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1044] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53625"
-					"plane" "(591 -140 699) (591 99 699) (591 -140 388)"
-					vertices_plus
-					{
-						"v" "591 -140 699"
-						"v" "591 99 699"
-						"v" "591 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 788] 0.25"
-					"vaxis" "[0 0 -1 -104] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397564"
-				side
-				{
-					"id" "53634"
-					"plane" "(351 99 699) (351 -140 699) (327 -140 699)"
-					vertices_plus
-					{
-						"v" "351 99 699"
-						"v" "351 -140 699"
-						"v" "327 -140 699"
-						"v" "327 99 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1324] 0.15"
-					"vaxis" "[1 0 0 -1392] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53633"
-					"plane" "(351 -140 388) (327 -140 388) (327 -140 699)"
-					vertices_plus
-					{
-						"v" "351 -140 388"
-						"v" "327 -140 388"
-						"v" "327 -140 699"
-						"v" "351 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 68] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53632"
-					"plane" "(351 99 699) (327 99 699) (327 -140 388)"
-					vertices_plus
-					{
-						"v" "351 99 699"
-						"v" "327 99 699"
-						"v" "327 -140 388"
-						"v" "351 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 64] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53631"
-					"plane" "(327 -140 388) (327 99 699) (327 -140 699)"
-					vertices_plus
-					{
-						"v" "327 -140 388"
-						"v" "327 99 699"
-						"v" "327 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1044] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53630"
-					"plane" "(351 -140 699) (351 99 699) (351 -140 388)"
-					vertices_plus
-					{
-						"v" "351 -140 699"
-						"v" "351 99 699"
-						"v" "351 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 788] 0.25"
-					"vaxis" "[0 0 -1 -104] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397533"
-				side
-				{
-					"id" "53640"
-					"plane" "(111 -32 547) (111 -44 547) (327 -44 547)"
-					vertices_plus
-					{
-						"v" "111 -32 547"
-						"v" "111 -44 547"
-						"v" "327 -44 547"
-						"v" "327 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -740] 0.15"
-					"vaxis" "[0 -1 0 -213.333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53639"
-					"plane" "(327 -32 547) (327 38.0926 638.207) (111 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "327 -32 547"
-						"v" "327 38.0926 638.207"
-						"v" "111 38.0926 638.207"
-						"v" "111 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 61.6773] 0.155"
-					"vaxis" "[0 0 -1 21.4648] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53638"
-					"plane" "(111 38.0926 638.207) (111 30.816 643.655) (111 -44 547)"
-					vertices_plus
-					{
-						"v" "111 38.0926 638.207"
-						"v" "111 30.816 643.655"
-						"v" "111 -44 547"
-						"v" "111 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 -732] 0.15"
-					"vaxis" "[0 0 -1 195.035] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53637"
-					"plane" "(327 -44 547) (327 30.8156 643.656) (327 38.0926 638.207)"
-					vertices_plus
-					{
-						"v" "327 -44 547"
-						"v" "327 30.8156 643.656"
-						"v" "327 38.0926 638.207"
-						"v" "327 -32 547"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 1 0 36] 0.15"
-					"vaxis" "[0 0 -1 195.037] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53636"
-					"plane" "(111 -44 547) (111 30.816 643.655) (327 30.8156 643.656)"
-					vertices_plus
-					{
-						"v" "111 -44 547"
-						"v" "111 30.816 643.655"
-						"v" "327 30.8156 643.656"
-						"v" "327 -44 547"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 -50.667] 0.15"
-					"vaxis" "[0 0 -1 3.039] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53635"
-					"plane" "(327 38.0926 638.207) (327 30.8156 643.656) (111 30.816 643.655)"
-					vertices_plus
-					{
-						"v" "327 38.0926 638.207"
-						"v" "327 30.8156 643.656"
-						"v" "111 30.816 643.655"
-						"v" "111 38.0926 638.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 -562.667] 0.15"
-					"vaxis" "[0 -1 0 253.946] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "391046"
-				side
-				{
-					"id" "53645"
-					"plane" "(111 99 699) (111 -140 699) (87 -140 699)"
-					vertices_plus
-					{
-						"v" "111 99 699"
-						"v" "111 -140 699"
-						"v" "87 -140 699"
-						"v" "87 99 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1324] 0.15"
-					"vaxis" "[1 0 0 208] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53644"
-					"plane" "(111 -140 388) (87 -140 388) (87 -140 699)"
-					vertices_plus
-					{
-						"v" "111 -140 388"
-						"v" "87 -140 388"
-						"v" "87 -140 699"
-						"v" "111 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -892] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53643"
-					"plane" "(111 99 699) (87 99 699) (87 -140 388)"
-					vertices_plus
-					{
-						"v" "111 99 699"
-						"v" "87 99 699"
-						"v" "87 -140 388"
-						"v" "111 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -896] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53642"
-					"plane" "(87 -140 388) (87 99 699) (87 -140 699)"
-					vertices_plus
-					{
-						"v" "87 -140 388"
-						"v" "87 99 699"
-						"v" "87 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1044] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53641"
-					"plane" "(111 -140 699) (111 99 699) (111 -140 388)"
-					vertices_plus
-					{
-						"v" "111 -140 699"
-						"v" "111 99 699"
-						"v" "111 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 788] 0.25"
-					"vaxis" "[0 0 -1 -104] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "386628"
-				side
-				{
-					"id" "53650"
-					"plane" "(-129 99 699) (-129 -140 699) (-141 -140 699)"
-					vertices_plus
-					{
-						"v" "-129 99 699"
-						"v" "-129 -140 699"
-						"v" "-141 -140 699"
-						"v" "-141 99 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1324] 0.15"
-					"vaxis" "[1 0 0 -240] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53649"
-					"plane" "(-129 -140 388) (-141 -140 388) (-141 -140 699)"
-					vertices_plus
-					{
-						"v" "-129 -140 388"
-						"v" "-141 -140 388"
-						"v" "-141 -140 699"
-						"v" "-129 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 196] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53648"
-					"plane" "(-129 99 699) (-141 99 699) (-141 -140 388)"
-					vertices_plus
-					{
-						"v" "-129 99 699"
-						"v" "-141 99 699"
-						"v" "-141 -140 388"
-						"v" "-129 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 192] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53647"
-					"plane" "(-141 -140 388) (-141 99 699) (-141 -140 699)"
-					vertices_plus
-					{
-						"v" "-141 -140 388"
-						"v" "-141 99 699"
-						"v" "-141 -140 699"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 1044] 0.25"
-					"vaxis" "[0 0 -1 24] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53646"
-					"plane" "(-129 -140 699) (-129 99 699) (-129 -140 388)"
-					vertices_plus
-					{
-						"v" "-129 -140 699"
-						"v" "-129 99 699"
-						"v" "-129 -140 388"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 1 0 788] 0.25"
-					"vaxis" "[0 0 -1 -104] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397613"
-				side
-				{
-					"id" "53655"
-					"plane" "(-1101 579 709) (-1089 579 709) (-1089 339 709)"
-					vertices_plus
-					{
-						"v" "-1101 579 709"
-						"v" "-1089 579 709"
-						"v" "-1089 339 709"
-						"v" "-1101 339 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 148] 0.15"
-					"vaxis" "[1 0 0 16] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53654"
-					"plane" "(-1101 579 709) (-1101 579 398) (-1089 579 398)"
-					vertices_plus
-					{
-						"v" "-1101 579 709"
-						"v" "-1101 579 398"
-						"v" "-1089 579 398"
-						"v" "-1089 579 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -60] 0.25"
-					"vaxis" "[0 0 -1 0] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53653"
-					"plane" "(-1101 579 398) (-1101 339 709) (-1089 339 709)"
-					vertices_plus
-					{
-						"v" "-1101 579 398"
-						"v" "-1101 339 709"
-						"v" "-1089 339 709"
-						"v" "-1089 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -1600] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53652"
-					"plane" "(-1101 339 709) (-1101 579 398) (-1101 579 709)"
-					vertices_plus
-					{
-						"v" "-1101 339 709"
-						"v" "-1101 579 398"
-						"v" "-1101 579 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 748] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53651"
-					"plane" "(-1089 339 709) (-1089 579 709) (-1089 579 398)"
-					vertices_plus
-					{
-						"v" "-1089 339 709"
-						"v" "-1089 579 709"
-						"v" "-1089 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 492] 0.25"
-					"vaxis" "[0 0 -1 -64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397611"
-				side
-				{
-					"id" "53661"
-					"plane" "(-873 470 556) (-873 482 556) (-1089 482 556)"
-					vertices_plus
-					{
-						"v" "-873 470 556"
-						"v" "-873 482 556"
-						"v" "-1089 482 556"
-						"v" "-1089 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 92] 0.15"
-					"vaxis" "[0 1 0 -61.3333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53660"
-					"plane" "(-1089 470 556) (-1089 399.907 647.207) (-873 399.907 647.207)"
-					vertices_plus
-					{
-						"v" "-1089 470 556"
-						"v" "-1089 399.907 647.207"
-						"v" "-873 399.907 647.207"
-						"v" "-873 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -512.258] 0.155"
-					"vaxis" "[0 0 -1 79.5294] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53659"
-					"plane" "(-1089 470 556) (-1089 482 556) (-1089 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-1089 470 556"
-						"v" "-1089 482 556"
-						"v" "-1089 407.184 652.655"
-						"v" "-1089 399.907 647.207"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.964666] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53658"
-					"plane" "(-873 470 556) (-873 399.907 647.207) (-873 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-873 470 556"
-						"v" "-873 399.907 647.207"
-						"v" "-873 407.184 652.656"
-						"v" "-873 482 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[0 -1 0 908] 0.15"
-					"vaxis" "[0 0 -1 255.037] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53657"
-					"plane" "(-873 482 556) (-873 407.184 652.656) (-1089 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-873 482 556"
-						"v" "-873 407.184 652.656"
-						"v" "-1089 407.184 652.655"
-						"v" "-1089 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 -0.960677] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53656"
-					"plane" "(-1089 399.907 647.207) (-1089 407.184 652.655) (-873 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-1089 399.907 647.207"
-						"v" "-1089 407.184 652.655"
-						"v" "-873 407.184 652.656"
-						"v" "-873 399.907 647.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 269.333] 0.15"
-					"vaxis" "[0 1 0 -618.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397610"
-				side
-				{
-					"id" "53667"
-					"plane" "(-1089 590 413.916) (-1089 590 399) (-873 590 399)"
-					vertices_plus
-					{
-						"v" "-1089 590 413.916"
-						"v" "-1089 590 399"
-						"v" "-873 590 399"
-						"v" "-873 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -17.3333] 0.15"
-					"vaxis" "[0 0 -1 7.44833] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53666"
-					"plane" "(-873 519.907 490.207) (-873 590 399) (-1089 590 399)"
-					vertices_plus
-					{
-						"v" "-873 519.907 490.207"
-						"v" "-873 590 399"
-						"v" "-1089 590 399"
-						"v" "-1089 519.907 490.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -21.3333] 0.15"
-					"vaxis" "[0 0 -1 196.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53665"
-					"plane" "(-1089 527.184 495.655) (-1089 519.909 490.208) (-1089 590 399)"
-					vertices_plus
-					{
-						"v" "-1089 527.184 495.655"
-						"v" "-1089 519.909 490.208"
-						"v" "-1089 590 399"
-						"v" "-1089 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3683] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53664"
-					"plane" "(-873 527.184 495.656) (-873 590 413.918) (-873 590 399)"
-					vertices_plus
-					{
-						"v" "-873 527.184 495.656"
-						"v" "-873 590 413.918"
-						"v" "-873 590 399"
-						"v" "-873 519.908 490.208"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3703] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53663"
-					"plane" "(-1089 527.185 495.656) (-1089 590 413.916) (-873 590 413.916)"
-					vertices_plus
-					{
-						"v" "-1089 527.185 495.656"
-						"v" "-1089 590 413.916"
-						"v" "-873 590 413.916"
-						"v" "-873 527.185 495.656"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 40.3723] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53662"
-					"plane" "(-873 527.184 495.656) (-873 519.908 490.208) (-1089 519.908 490.208)"
-					vertices_plus
-					{
-						"v" "-873 527.184 495.656"
-						"v" "-873 519.908 490.208"
-						"v" "-1089 519.908 490.208"
-						"v" "-1089 527.184 495.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 269.333] 0.15"
-					"vaxis" "[0 1 0 -394.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397608"
-				side
-				{
-					"id" "53673"
-					"plane" "(-633 470 556) (-633 482 556) (-849 482 556)"
-					vertices_plus
-					{
-						"v" "-633 470 556"
-						"v" "-633 482 556"
-						"v" "-849 482 556"
-						"v" "-849 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 540] 0.15"
-					"vaxis" "[0 1 0 -61.3333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53672"
-					"plane" "(-849 470 556) (-849 399.907 647.207) (-633 399.907 647.207)"
-					vertices_plus
-					{
-						"v" "-849 470 556"
-						"v" "-849 399.907 647.207"
-						"v" "-633 399.907 647.207"
-						"v" "-633 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -1011.87] 0.155"
-					"vaxis" "[0 0 -1 79.5294] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53671"
-					"plane" "(-849 470 556) (-849 482 556) (-849 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-849 470 556"
-						"v" "-849 482 556"
-						"v" "-849 407.184 652.655"
-						"v" "-849 399.907 647.207"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.964666] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53670"
-					"plane" "(-633 470 556) (-633 399.907 647.207) (-633 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-633 470 556"
-						"v" "-633 399.907 647.207"
-						"v" "-633 407.184 652.656"
-						"v" "-633 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.962656] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53669"
-					"plane" "(-633 482 556) (-633 407.184 652.656) (-849 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-633 482 556"
-						"v" "-633 407.184 652.656"
-						"v" "-849 407.184 652.655"
-						"v" "-849 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 -0.960677] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53668"
-					"plane" "(-849 399.907 647.207) (-849 407.184 652.655) (-633 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-849 399.907 647.207"
-						"v" "-849 407.184 652.655"
-						"v" "-633 407.184 652.656"
-						"v" "-633 399.907 647.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 717.333] 0.15"
-					"vaxis" "[0 1 0 -618.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397606"
-				side
-				{
-					"id" "53679"
-					"plane" "(-849 590 413.916) (-849 590 399) (-633 590 399)"
-					vertices_plus
-					{
-						"v" "-849 590 413.916"
-						"v" "-849 590 399"
-						"v" "-633 590 399"
-						"v" "-633 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -17.3333] 0.15"
-					"vaxis" "[0 0 -1 7.44833] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53678"
-					"plane" "(-633 519.907 490.207) (-633 590 399) (-849 590 399)"
-					vertices_plus
-					{
-						"v" "-633 519.907 490.207"
-						"v" "-633 590 399"
-						"v" "-849 590 399"
-						"v" "-849 519.907 490.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -469.333] 0.15"
-					"vaxis" "[0 0 -1 196.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53677"
-					"plane" "(-849 527.184 495.655) (-849 519.909 490.208) (-849 590 399)"
-					vertices_plus
-					{
-						"v" "-849 527.184 495.655"
-						"v" "-849 519.909 490.208"
-						"v" "-849 590 399"
-						"v" "-849 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3683] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53676"
-					"plane" "(-633 527.184 495.656) (-633 590 413.918) (-633 590 399)"
-					vertices_plus
-					{
-						"v" "-633 527.184 495.656"
-						"v" "-633 590 413.918"
-						"v" "-633 590 399"
-						"v" "-633 519.908 490.208"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3703] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53675"
-					"plane" "(-849 527.185 495.656) (-849 590 413.916) (-633 590 413.916)"
-					vertices_plus
-					{
-						"v" "-849 527.185 495.656"
-						"v" "-849 590 413.916"
-						"v" "-633 590 413.916"
-						"v" "-633 527.185 495.656"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 40.3723] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53674"
-					"plane" "(-633 527.184 495.656) (-633 519.908 490.208) (-849 519.908 490.208)"
-					vertices_plus
-					{
-						"v" "-633 527.184 495.656"
-						"v" "-633 519.908 490.208"
-						"v" "-849 519.908 490.208"
-						"v" "-849 527.184 495.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 717.333] 0.15"
-					"vaxis" "[0 1 0 -394.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397609"
-				side
-				{
-					"id" "53684"
-					"plane" "(-873 579 709) (-849 579 709) (-849 339 709)"
-					vertices_plus
-					{
-						"v" "-873 579 709"
-						"v" "-849 579 709"
-						"v" "-849 339 709"
-						"v" "-873 339 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 20] 0.15"
-					"vaxis" "[1 0 0 16] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53683"
-					"plane" "(-873 579 709) (-873 579 398) (-849 579 398)"
-					vertices_plus
-					{
-						"v" "-873 579 709"
-						"v" "-873 579 398"
-						"v" "-849 579 398"
-						"v" "-849 579 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -60] 0.25"
-					"vaxis" "[0 0 -1 0] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53682"
-					"plane" "(-873 579 398) (-873 339 709) (-849 339 709)"
-					vertices_plus
-					{
-						"v" "-873 579 398"
-						"v" "-873 339 709"
-						"v" "-849 339 709"
-						"v" "-849 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -640] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53681"
-					"plane" "(-873 339 709) (-873 579 398) (-873 579 709)"
-					vertices_plus
-					{
-						"v" "-873 339 709"
-						"v" "-873 579 398"
-						"v" "-873 579 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 748] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53680"
-					"plane" "(-849 339 709) (-849 579 709) (-849 579 398)"
-					vertices_plus
-					{
-						"v" "-849 339 709"
-						"v" "-849 579 709"
-						"v" "-849 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 492] 0.25"
-					"vaxis" "[0 0 -1 -64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397602"
-				side
-				{
-					"id" "53690"
-					"plane" "(-393 470 556) (-393 482 556) (-609 482 556)"
-					vertices_plus
-					{
-						"v" "-393 470 556"
-						"v" "-393 482 556"
-						"v" "-609 482 556"
-						"v" "-609 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 988] 0.15"
-					"vaxis" "[0 1 0 -61.3333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53689"
-					"plane" "(-609 470 556) (-609 399.907 647.207) (-393 399.907 647.207)"
-					vertices_plus
-					{
-						"v" "-609 470 556"
-						"v" "-609 399.907 647.207"
-						"v" "-393 399.907 647.207"
-						"v" "-393 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -487.484] 0.155"
-					"vaxis" "[0 0 -1 79.5294] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53688"
-					"plane" "(-609 470 556) (-609 482 556) (-609 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-609 470 556"
-						"v" "-609 482 556"
-						"v" "-609 407.184 652.655"
-						"v" "-609 399.907 647.207"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.964666] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53687"
-					"plane" "(-393 470 556) (-393 399.907 647.207) (-393 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-393 470 556"
-						"v" "-393 399.907 647.207"
-						"v" "-393 407.184 652.656"
-						"v" "-393 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.962656] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53686"
-					"plane" "(-393 482 556) (-393 407.184 652.656) (-609 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-393 482 556"
-						"v" "-393 407.184 652.656"
-						"v" "-609 407.184 652.655"
-						"v" "-609 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 -0.960677] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53685"
-					"plane" "(-609 399.907 647.207) (-609 407.184 652.655) (-393 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-609 399.907 647.207"
-						"v" "-609 407.184 652.655"
-						"v" "-393 407.184 652.656"
-						"v" "-393 399.907 647.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 141.333] 0.15"
-					"vaxis" "[0 1 0 -618.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397605"
-				side
-				{
-					"id" "53695"
-					"plane" "(-633 579 709) (-609 579 709) (-609 339 709)"
-					vertices_plus
-					{
-						"v" "-633 579 709"
-						"v" "-609 579 709"
-						"v" "-609 339 709"
-						"v" "-633 339 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 20] 0.15"
-					"vaxis" "[1 0 0 16] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53694"
-					"plane" "(-633 579 709) (-633 579 398) (-609 579 398)"
-					vertices_plus
-					{
-						"v" "-633 579 709"
-						"v" "-633 579 398"
-						"v" "-609 579 398"
-						"v" "-609 579 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -60] 0.25"
-					"vaxis" "[0 0 -1 0] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53693"
-					"plane" "(-633 579 398) (-633 339 709) (-609 339 709)"
-					vertices_plus
-					{
-						"v" "-633 579 398"
-						"v" "-633 339 709"
-						"v" "-609 339 709"
-						"v" "-609 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -1728] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53692"
-					"plane" "(-633 339 709) (-633 579 398) (-633 579 709)"
-					vertices_plus
-					{
-						"v" "-633 339 709"
-						"v" "-633 579 398"
-						"v" "-633 579 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 748] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53691"
-					"plane" "(-609 339 709) (-609 579 709) (-609 579 398)"
-					vertices_plus
-					{
-						"v" "-609 339 709"
-						"v" "-609 579 709"
-						"v" "-609 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 492] 0.25"
-					"vaxis" "[0 0 -1 -64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397604"
-				side
-				{
-					"id" "53701"
-					"plane" "(-609 590 413.916) (-609 590 399) (-393 590 399)"
-					vertices_plus
-					{
-						"v" "-609 590 413.916"
-						"v" "-609 590 399"
-						"v" "-393 590 399"
-						"v" "-393 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -17.3333] 0.15"
-					"vaxis" "[0 0 -1 7.44833] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53700"
-					"plane" "(-393 519.907 490.207) (-393 590 399) (-609 590 399)"
-					vertices_plus
-					{
-						"v" "-393 519.907 490.207"
-						"v" "-393 590 399"
-						"v" "-609 590 399"
-						"v" "-609 519.907 490.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -917.333] 0.15"
-					"vaxis" "[0 0 -1 196.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53699"
-					"plane" "(-609 527.184 495.655) (-609 519.909 490.208) (-609 590 399)"
-					vertices_plus
-					{
-						"v" "-609 527.184 495.655"
-						"v" "-609 519.909 490.208"
-						"v" "-609 590 399"
-						"v" "-609 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3683] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53698"
-					"plane" "(-393 527.184 495.656) (-393 590 413.918) (-393 590 399)"
-					vertices_plus
-					{
-						"v" "-393 527.184 495.656"
-						"v" "-393 590 413.918"
-						"v" "-393 590 399"
-						"v" "-393 519.908 490.208"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3703] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53697"
-					"plane" "(-609 527.185 495.656) (-609 590 413.916) (-393 590 413.916)"
-					vertices_plus
-					{
-						"v" "-609 527.185 495.656"
-						"v" "-609 590 413.916"
-						"v" "-393 590 413.916"
-						"v" "-393 527.185 495.656"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 40.3723] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53696"
-					"plane" "(-393 527.184 495.656) (-393 519.908 490.208) (-609 519.908 490.208)"
-					vertices_plus
-					{
-						"v" "-393 527.184 495.656"
-						"v" "-393 519.908 490.208"
-						"v" "-609 519.908 490.208"
-						"v" "-609 527.184 495.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 141.333] 0.15"
-					"vaxis" "[0 1 0 -394.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397598"
-				side
-				{
-					"id" "53707"
-					"plane" "(-369 590 413.916) (-369 590 399) (-153 590 399)"
-					vertices_plus
-					{
-						"v" "-369 590 413.916"
-						"v" "-369 590 399"
-						"v" "-153 590 399"
-						"v" "-153 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -17.3333] 0.15"
-					"vaxis" "[0 0 -1 7.44833] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53706"
-					"plane" "(-153 519.907 490.207) (-153 590 399) (-369 590 399)"
-					vertices_plus
-					{
-						"v" "-153 519.907 490.207"
-						"v" "-153 590 399"
-						"v" "-369 590 399"
-						"v" "-369 519.907 490.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -341.333] 0.15"
-					"vaxis" "[0 0 -1 196.049] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53705"
-					"plane" "(-369 527.184 495.655) (-369 519.909 490.208) (-369 590 399)"
-					vertices_plus
-					{
-						"v" "-369 527.184 495.655"
-						"v" "-369 519.909 490.208"
-						"v" "-369 590 399"
-						"v" "-369 590 413.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3683] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53704"
-					"plane" "(-153 527.184 495.656) (-153 590 413.918) (-153 590 399)"
-					vertices_plus
-					{
-						"v" "-153 527.184 495.656"
-						"v" "-153 590 413.918"
-						"v" "-153 590 399"
-						"v" "-153 519.908 490.208"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 44] 0.15"
-					"vaxis" "[0 0 -1 40.3703] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53703"
-					"plane" "(-369 527.185 495.656) (-369 590 413.916) (-153 590 413.916)"
-					vertices_plus
-					{
-						"v" "-369 527.185 495.656"
-						"v" "-369 590 413.916"
-						"v" "-153 590 413.916"
-						"v" "-153 527.185 495.656"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 40.3723] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53702"
-					"plane" "(-153 527.184 495.656) (-153 519.908 490.208) (-369 519.908 490.208)"
-					vertices_plus
-					{
-						"v" "-153 527.184 495.656"
-						"v" "-153 519.908 490.208"
-						"v" "-369 519.908 490.208"
-						"v" "-369 527.184 495.656"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 589.333] 0.15"
-					"vaxis" "[0 1 0 -394.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397599"
-				side
-				{
-					"id" "53713"
-					"plane" "(-153 470 556) (-153 482 556) (-369 482 556)"
-					vertices_plus
-					{
-						"v" "-153 470 556"
-						"v" "-153 482 556"
-						"v" "-369 482 556"
-						"v" "-369 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 412] 0.15"
-					"vaxis" "[0 1 0 -61.3333] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "3"
-				}
-				side
-				{
-					"id" "53712"
-					"plane" "(-369 470 556) (-369 399.907 647.207) (-153 399.907 647.207)"
-					vertices_plus
-					{
-						"v" "-369 470 556"
-						"v" "-369 399.907 647.207"
-						"v" "-153 399.907 647.207"
-						"v" "-153 470 556"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[-1 0 0 -987.096] 0.155"
-					"vaxis" "[0 0 -1 79.5294] 0.155"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53711"
-					"plane" "(-369 470 556) (-369 482 556) (-369 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-369 470 556"
-						"v" "-369 482 556"
-						"v" "-369 407.184 652.655"
-						"v" "-369 399.907 647.207"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.964666] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53710"
-					"plane" "(-153 470 556) (-153 399.907 647.207) (-153 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-153 470 556"
-						"v" "-153 399.907 647.207"
-						"v" "-153 407.184 652.656"
-						"v" "-153 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 12] 0.15"
-					"vaxis" "[0 0 -1 -0.962656] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53709"
-					"plane" "(-153 482 556) (-153 407.184 652.656) (-369 407.184 652.655)"
-					vertices_plus
-					{
-						"v" "-153 482 556"
-						"v" "-153 407.184 652.656"
-						"v" "-369 407.184 652.655"
-						"v" "-369 482 556"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[1 0 0 13.3333] 0.15"
-					"vaxis" "[0 0 -1 -0.960677] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53708"
-					"plane" "(-369 399.907 647.207) (-369 407.184 652.655) (-153 407.184 652.656)"
-					vertices_plus
-					{
-						"v" "-369 399.907 647.207"
-						"v" "-369 407.184 652.655"
-						"v" "-153 407.184 652.656"
-						"v" "-153 399.907 647.207"
-					}
-					"material" "BAZAAR/STONE_WALLSLABS"
-					"uaxis" "[1 0 0 589.333] 0.15"
-					"vaxis" "[0 1 0 -618.053] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397601"
-				side
-				{
-					"id" "53718"
-					"plane" "(-393 579 709) (-369 579 709) (-369 339 709)"
-					vertices_plus
-					{
-						"v" "-393 579 709"
-						"v" "-369 579 709"
-						"v" "-369 339 709"
-						"v" "-393 339 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 20] 0.15"
-					"vaxis" "[1 0 0 16.0034] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53717"
-					"plane" "(-393 579 709) (-393 579 398) (-369 579 398)"
-					vertices_plus
-					{
-						"v" "-393 579 709"
-						"v" "-393 579 398"
-						"v" "-369 579 398"
-						"v" "-369 579 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -60] 0.25"
-					"vaxis" "[0 0 -1 0] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53716"
-					"plane" "(-393 579 398) (-393 339 709) (-369 339 709)"
-					vertices_plus
-					{
-						"v" "-393 579 398"
-						"v" "-393 339 709"
-						"v" "-369 339 709"
-						"v" "-369 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -768] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53715"
-					"plane" "(-393 339 709) (-393 579 398) (-393 579 709)"
-					vertices_plus
-					{
-						"v" "-393 339 709"
-						"v" "-393 579 398"
-						"v" "-393 579 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 748] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53714"
-					"plane" "(-369 339 709) (-369 579 709) (-369 579 398)"
-					vertices_plus
-					{
-						"v" "-369 339 709"
-						"v" "-369 579 709"
-						"v" "-369 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 492] 0.25"
-					"vaxis" "[0 0 -1 -64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397597"
-				side
-				{
-					"id" "53723"
-					"plane" "(-153 579 709) (-141 579 709) (-141 339 709)"
-					vertices_plus
-					{
-						"v" "-153 579 709"
-						"v" "-141 579 709"
-						"v" "-141 339 709"
-						"v" "-153 339 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 148] 0.15"
-					"vaxis" "[1 0 0 1888] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53722"
-					"plane" "(-153 579 709) (-153 579 398) (-141 579 398)"
-					vertices_plus
-					{
-						"v" "-153 579 709"
-						"v" "-153 579 398"
-						"v" "-141 579 398"
-						"v" "-141 579 709"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -44] 0.25"
-					"vaxis" "[0 0 -1 0] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53721"
-					"plane" "(-153 579 398) (-153 339 709) (-141 339 709)"
-					vertices_plus
-					{
-						"v" "-153 579 398"
-						"v" "-153 339 709"
-						"v" "-141 339 709"
-						"v" "-141 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[-1 0 0 -1904] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53720"
-					"plane" "(-153 339 709) (-153 579 398) (-153 579 709)"
-					vertices_plus
-					{
-						"v" "-153 339 709"
-						"v" "-153 579 398"
-						"v" "-153 579 709"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 748] 0.25"
-					"vaxis" "[0 0 -1 64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53719"
-					"plane" "(-141 339 709) (-141 579 709) (-141 579 398)"
-					vertices_plus
-					{
-						"v" "-141 339 709"
-						"v" "-141 579 709"
-						"v" "-141 579 398"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[0 -1 0 492] 0.25"
-					"vaxis" "[0 0 -1 -64] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397603"
-				side
-				{
-					"id" "53729"
-					"plane" "(-393 364 714) (-609 364 714) (-609 590 714)"
-					vertices_plus
-					{
-						"v" "-393 364 714"
-						"v" "-609 364 714"
-						"v" "-609 590 714"
-						"v" "-393 590 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 36] 0.15"
-					"vaxis" "[1 0 0 0] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53728"
-					"plane" "(-393 590 417.917) (-393 590 714) (-609 590 714)"
-					vertices_plus
-					{
-						"v" "-393 590 417.917"
-						"v" "-393 590 714"
-						"v" "-609 590 714"
-						"v" "-609 590 417.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -12] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53727"
-					"plane" "(-609 364 712) (-609 590 417.919) (-609 590 714)"
-					vertices_plus
-					{
-						"v" "-609 364 712"
-						"v" "-609 590 417.919"
-						"v" "-609 590 714"
-						"v" "-609 364 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53726"
-					"plane" "(-393 364 712) (-393 364 714) (-393 590 714)"
-					vertices_plus
-					{
-						"v" "-393 364 712"
-						"v" "-393 364 714"
-						"v" "-393 590 714"
-						"v" "-393 590 417.916"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 -44] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53725"
-					"plane" "(-609 364 712) (-609 364 714) (-393 364 714)"
-					vertices_plus
-					{
-						"v" "-609 364 712"
-						"v" "-609 364 714"
-						"v" "-393 364 714"
-						"v" "-393 364 712"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 1928] 0.25"
-					"vaxis" "[0 0 -1 60] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53724"
-					"plane" "(-609 364 712) (-393 364 712) (-393 590 417.914)"
-					vertices_plus
-					{
-						"v" "-609 364 712"
-						"v" "-393 364 712"
-						"v" "-393 590 417.914"
-						"v" "-609 590 417.914"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 84.1305] 1.15"
-					"vaxis" "[0 0 -1 261.637] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397600"
-				side
-				{
-					"id" "53735"
-					"plane" "(-153 364 714) (-369 364 714) (-369 590 714)"
-					vertices_plus
-					{
-						"v" "-153 364 714"
-						"v" "-369 364 714"
-						"v" "-369 590 714"
-						"v" "-153 590 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 36] 0.15"
-					"vaxis" "[1 0 0 0.00333405] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53734"
-					"plane" "(-153 590 417.917) (-153 590 714) (-369 590 714)"
-					vertices_plus
-					{
-						"v" "-153 590 417.917"
-						"v" "-153 590 714"
-						"v" "-369 590 714"
-						"v" "-369 590 417.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -12] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53733"
-					"plane" "(-369 364 712) (-369 590 417.919) (-369 590 714)"
-					vertices_plus
-					{
-						"v" "-369 364 712"
-						"v" "-369 590 417.919"
-						"v" "-369 590 714"
-						"v" "-369 364 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53732"
-					"plane" "(-153 364 712) (-153 364 714) (-153 590 714)"
-					vertices_plus
-					{
-						"v" "-153 364 712"
-						"v" "-153 364 714"
-						"v" "-153 590 714"
-						"v" "-153 590 417.916"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 -44] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53731"
-					"plane" "(-369 364 712) (-369 364 714) (-153 364 714)"
-					vertices_plus
-					{
-						"v" "-369 364 712"
-						"v" "-369 364 714"
-						"v" "-153 364 714"
-						"v" "-153 364 712"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 968] 0.25"
-					"vaxis" "[0 0 -1 60] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53730"
-					"plane" "(-369 364 712) (-153 364 712) (-153 590 417.914)"
-					vertices_plus
-					{
-						"v" "-369 364 712"
-						"v" "-153 364 712"
-						"v" "-153 590 417.914"
-						"v" "-369 590 417.914"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 131.435] 1.15"
-					"vaxis" "[0 0 -1 261.637] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397612"
-				side
-				{
-					"id" "53741"
-					"plane" "(-873 364 714) (-1089 364 714) (-1089 590 714)"
-					vertices_plus
-					{
-						"v" "-873 364 714"
-						"v" "-1089 364 714"
-						"v" "-1089 590 714"
-						"v" "-873 590 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 36] 0.15"
-					"vaxis" "[1 0 0 0.00333405] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53740"
-					"plane" "(-873 590 417.917) (-873 590 714) (-1089 590 714)"
-					vertices_plus
-					{
-						"v" "-873 590 417.917"
-						"v" "-873 590 714"
-						"v" "-1089 590 714"
-						"v" "-1089 590 417.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -12] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53739"
-					"plane" "(-1089 364 712) (-1089 590 417.919) (-1089 590 714)"
-					vertices_plus
-					{
-						"v" "-1089 364 712"
-						"v" "-1089 590 417.919"
-						"v" "-1089 590 714"
-						"v" "-1089 364 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53738"
-					"plane" "(-873 364 712) (-873 364 714) (-873 590 714)"
-					vertices_plus
-					{
-						"v" "-873 364 712"
-						"v" "-873 364 714"
-						"v" "-873 590 714"
-						"v" "-873 590 417.916"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 -44] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53737"
-					"plane" "(-1089 364 712) (-1089 364 714) (-873 364 714)"
-					vertices_plus
-					{
-						"v" "-1089 364 712"
-						"v" "-1089 364 714"
-						"v" "-873 364 714"
-						"v" "-873 364 712"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 1800] 0.25"
-					"vaxis" "[0 0 -1 60] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53736"
-					"plane" "(-1089 364 712) (-873 364 712) (-873 590 417.914)"
-					vertices_plus
-					{
-						"v" "-1089 364 712"
-						"v" "-873 364 712"
-						"v" "-873 590 417.914"
-						"v" "-1089 590 417.914"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 245.522] 1.15"
-					"vaxis" "[0 0 -1 261.636] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
-		}
-		hidden
-		{
-			solid
-			{
-				"id" "397607"
-				side
-				{
-					"id" "53747"
-					"plane" "(-633 364 714) (-849 364 714) (-849 590 714)"
-					vertices_plus
-					{
-						"v" "-633 364 714"
-						"v" "-849 364 714"
-						"v" "-849 590 714"
-						"v" "-633 590 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 36] 0.15"
-					"vaxis" "[1 0 0 0] 0.15"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53746"
-					"plane" "(-633 590 417.917) (-633 590 714) (-849 590 714)"
-					vertices_plus
-					{
-						"v" "-633 590 417.917"
-						"v" "-633 590 714"
-						"v" "-849 590 714"
-						"v" "-849 590 417.917"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[-1 0 0 -12] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53745"
-					"plane" "(-849 364 712) (-849 590 417.919) (-849 590 714)"
-					vertices_plus
-					{
-						"v" "-849 364 712"
-						"v" "-849 590 417.919"
-						"v" "-849 590 714"
-						"v" "-849 364 714"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 20] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53744"
-					"plane" "(-633 364 712) (-633 364 714) (-633 590 714)"
-					vertices_plus
-					{
-						"v" "-633 364 712"
-						"v" "-633 364 714"
-						"v" "-633 590 714"
-						"v" "-633 590 417.916"
-					}
-					"material" "TOOLS/TOOLSNODRAW"
-					"uaxis" "[0 -1 0 28] 0.25"
-					"vaxis" "[0 0 -1 -44] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53743"
-					"plane" "(-849 364 712) (-849 364 714) (-633 364 714)"
-					vertices_plus
-					{
-						"v" "-849 364 712"
-						"v" "-849 364 714"
-						"v" "-633 364 714"
-						"v" "-633 364 712"
-					}
-					"material" "BAZAAR/STONE_PLANKS"
-					"uaxis" "[1 0 0 840] 0.25"
-					"vaxis" "[0 0 -1 60] 0.25"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				side
-				{
-					"id" "53742"
-					"plane" "(-849 364 712) (-633 364 712) (-633 590 417.914)"
-					vertices_plus
-					{
-						"v" "-849 364 712"
-						"v" "-633 364 712"
-						"v" "-633 590 417.914"
-						"v" "-849 590 417.914"
-					}
-					"material" "BAZAAR/FACADE_WINDOWS"
-					"uaxis" "[1 0 0 36.8261] 1.15"
-					"vaxis" "[0 0 -1 261.637] 0.55"
-					"rotation" "0"
-					"lightmapscale" "16"
-					"smoothing_groups" "0"
-				}
-				editor
-				{
-					"color" "0 180 0"
-					"visgroupshown" "1"
-					"visgroupautoshown" "1"
-				}
-			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 -1 0 -546.054] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
 		}
 		editor
 		{
 			"color" "0 180 0"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
-			"logicalpos" "[0 16000]"
 		}
+	}
+	solid
+	{
+		"id" "397534"
+		side
+		{
+			"id" "53565"
+			"plane" "(327 -152 404.917) (327 -152 390) (111 -152 390)"
+			vertices_plus
+			{
+				"v" "327 -152 404.917"
+				"v" "327 -152 390"
+				"v" "111 -152 390"
+				"v" "111 -152 404.916"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 814.667] 0.15"
+			"vaxis" "[0 0 -1 651.448] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53564"
+			"plane" "(111 -81.9074 481.207) (111 -152 390) (327 -152 390)"
+			vertices_plus
+			{
+				"v" "111 -81.9074 481.207"
+				"v" "111 -152 390"
+				"v" "327 -152 390"
+				"v" "327 -81.9074 481.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 810.667] 0.15"
+			"vaxis" "[0 0 -1 136.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53563"
+			"plane" "(111 -152 404.917) (111 -152 390) (111 -81.9086 481.208)"
+			vertices_plus
+			{
+				"v" "111 -152 404.917"
+				"v" "111 -152 390"
+				"v" "111 -81.9086 481.208"
+				"v" "111 -89.184 486.655"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 68] 0.15"
+			"vaxis" "[0 0 -1 172.368] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53562"
+			"plane" "(327 -81.9078 481.208) (327 -152 390) (327 -152 404.918)"
+			vertices_plus
+			{
+				"v" "327 -81.9078 481.208"
+				"v" "327 -152 390"
+				"v" "327 -152 404.918"
+				"v" "327 -89.1844 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 836] 0.15"
+			"vaxis" "[0 0 -1 172.37] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53561"
+			"plane" "(327 -89.1846 486.656) (327 -152 404.916) (111 -152 404.916)"
+			vertices_plus
+			{
+				"v" "327 -89.1846 486.656"
+				"v" "327 -152 404.916"
+				"v" "111 -152 404.916"
+				"v" "111 -89.1847 486.656"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 -50.667] 0.15"
+			"vaxis" "[0 0 -1 44.372] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53560"
+			"plane" "(111 -89.1842 486.656) (111 -81.9081 481.208) (327 -81.9081 481.208)"
+			vertices_plus
+			{
+				"v" "111 -89.1842 486.656"
+				"v" "111 -81.9081 481.208"
+				"v" "327 -81.9081 481.208"
+				"v" "327 -89.1842 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -562.667] 0.15"
+			"vaxis" "[0 -1 0 -546.054] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397562"
+		side
+		{
+			"id" "53571"
+			"plane" "(567 -152 404.917) (567 -152 390) (351 -152 390)"
+			vertices_plus
+			{
+				"v" "567 -152 404.917"
+				"v" "567 -152 390"
+				"v" "351 -152 390"
+				"v" "351 -152 404.916"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 366.667] 0.15"
+			"vaxis" "[0 0 -1 651.448] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53570"
+			"plane" "(351 -81.9074 481.207) (351 -152 390) (567 -152 390)"
+			vertices_plus
+			{
+				"v" "351 -81.9074 481.207"
+				"v" "351 -152 390"
+				"v" "567 -152 390"
+				"v" "567 -81.9074 481.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 362.667] 0.15"
+			"vaxis" "[0 0 -1 136.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53569"
+			"plane" "(351 -152 404.917) (351 -152 390) (351 -81.9086 481.208)"
+			vertices_plus
+			{
+				"v" "351 -152 404.917"
+				"v" "351 -152 390"
+				"v" "351 -81.9086 481.208"
+				"v" "351 -89.184 486.655"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 68] 0.15"
+			"vaxis" "[0 0 -1 172.368] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53568"
+			"plane" "(567 -81.9078 481.208) (567 -152 390) (567 -152 404.918)"
+			vertices_plus
+			{
+				"v" "567 -81.9078 481.208"
+				"v" "567 -152 390"
+				"v" "567 -152 404.918"
+				"v" "567 -89.1844 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 836] 0.15"
+			"vaxis" "[0 0 -1 172.37] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53567"
+			"plane" "(567 -89.1846 486.656) (567 -152 404.916) (351 -152 404.916)"
+			vertices_plus
+			{
+				"v" "567 -89.1846 486.656"
+				"v" "567 -152 404.916"
+				"v" "351 -152 404.916"
+				"v" "351 -89.1847 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -114.667] 0.15"
+			"vaxis" "[0 0 -1 172.372] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53566"
+			"plane" "(351 -89.1842 486.656) (351 -81.9081 481.208) (567 -81.9081 481.208)"
+			vertices_plus
+			{
+				"v" "351 -89.1842 486.656"
+				"v" "351 -81.9081 481.208"
+				"v" "567 -81.9081 481.208"
+				"v" "567 -89.1842 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -114.667] 0.15"
+			"vaxis" "[0 -1 0 -546.054] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397573"
+		side
+		{
+			"id" "53577"
+			"plane" "(807 -152 404.917) (807 -152 390) (591 -152 390)"
+			vertices_plus
+			{
+				"v" "807 -152 404.917"
+				"v" "807 -152 390"
+				"v" "591 -152 390"
+				"v" "591 -152 404.916"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 942.667] 0.15"
+			"vaxis" "[0 0 -1 651.448] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53576"
+			"plane" "(591 -81.9074 481.207) (591 -152 390) (807 -152 390)"
+			vertices_plus
+			{
+				"v" "591 -81.9074 481.207"
+				"v" "591 -152 390"
+				"v" "807 -152 390"
+				"v" "807 -81.9074 481.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 938.667] 0.15"
+			"vaxis" "[0 0 -1 136.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53575"
+			"plane" "(591 -152 404.917) (591 -152 390) (591 -81.9086 481.208)"
+			vertices_plus
+			{
+				"v" "591 -152 404.917"
+				"v" "591 -152 390"
+				"v" "591 -81.9086 481.208"
+				"v" "591 -89.184 486.655"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 68] 0.15"
+			"vaxis" "[0 0 -1 172.368] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53574"
+			"plane" "(807 -81.9078 481.208) (807 -152 390) (807 -152 404.918)"
+			vertices_plus
+			{
+				"v" "807 -81.9078 481.208"
+				"v" "807 -152 390"
+				"v" "807 -152 404.918"
+				"v" "807 -89.1844 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 836] 0.15"
+			"vaxis" "[0 0 -1 172.37] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53573"
+			"plane" "(807 -89.1846 486.656) (807 -152 404.916) (591 -152 404.916)"
+			vertices_plus
+			{
+				"v" "807 -89.1846 486.656"
+				"v" "807 -152 404.916"
+				"v" "591 -152 404.916"
+				"v" "591 -89.1847 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -690.667] 0.15"
+			"vaxis" "[0 0 -1 172.372] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53572"
+			"plane" "(591 -89.1842 486.656) (591 -81.9081 481.208) (807 -81.9081 481.208)"
+			vertices_plus
+			{
+				"v" "591 -89.1842 486.656"
+				"v" "591 -81.9081 481.208"
+				"v" "807 -81.9081 481.208"
+				"v" "807 -89.1842 486.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -690.667] 0.15"
+			"vaxis" "[0 -1 0 -546.054] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397575"
+		side
+		{
+			"id" "53583"
+			"plane" "(591 -32 547) (591 -44 547) (807 -44 547)"
+			vertices_plus
+			{
+				"v" "591 -32 547"
+				"v" "591 -44 547"
+				"v" "807 -44 547"
+				"v" "807 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -868] 0.15"
+			"vaxis" "[0 -1 0 -213.333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53582"
+			"plane" "(807 -32 547) (807 38.0926 638.207) (591 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "807 -32 547"
+				"v" "807 38.0926 638.207"
+				"v" "591 38.0926 638.207"
+				"v" "591 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 86.4516] 0.155"
+			"vaxis" "[0 0 -1 21.4648] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53581"
+			"plane" "(591 38.0926 638.207) (591 30.816 643.655) (591 -44 547)"
+			vertices_plus
+			{
+				"v" "591 38.0926 638.207"
+				"v" "591 30.816 643.655"
+				"v" "591 -44 547"
+				"v" "591 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 -732] 0.15"
+			"vaxis" "[0 0 -1 195.035] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53580"
+			"plane" "(807 -44 547) (807 30.8156 643.656) (807 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "807 -44 547"
+				"v" "807 30.8156 643.656"
+				"v" "807 38.0926 638.207"
+				"v" "807 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 36] 0.15"
+			"vaxis" "[0 0 -1 195.037] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53579"
+			"plane" "(591 -44 547) (591 30.816 643.655) (807 30.8156 643.656)"
+			vertices_plus
+			{
+				"v" "591 -44 547"
+				"v" "591 30.816 643.655"
+				"v" "807 30.8156 643.656"
+				"v" "807 -44 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -690.667] 0.15"
+			"vaxis" "[0 0 -1 195.039] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53578"
+			"plane" "(807 38.0926 638.207) (807 30.8156 643.656) (591 30.816 643.655)"
+			vertices_plus
+			{
+				"v" "807 38.0926 638.207"
+				"v" "807 30.8156 643.656"
+				"v" "591 30.816 643.655"
+				"v" "591 38.0926 638.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -690.667] 0.15"
+			"vaxis" "[0 -1 0 253.946] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397561"
+		side
+		{
+			"id" "53589"
+			"plane" "(351 -32 547) (351 -44 547) (567 -44 547)"
+			vertices_plus
+			{
+				"v" "351 -32 547"
+				"v" "351 -44 547"
+				"v" "567 -44 547"
+				"v" "567 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -292] 0.15"
+			"vaxis" "[0 -1 0 -213.333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53588"
+			"plane" "(567 -32 547) (567 38.0926 638.207) (351 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "567 -32 547"
+				"v" "567 38.0926 638.207"
+				"v" "351 38.0926 638.207"
+				"v" "351 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 586.065] 0.155"
+			"vaxis" "[0 0 -1 21.4648] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53587"
+			"plane" "(351 38.0926 638.207) (351 30.816 643.655) (351 -44 547)"
+			vertices_plus
+			{
+				"v" "351 38.0926 638.207"
+				"v" "351 30.816 643.655"
+				"v" "351 -44 547"
+				"v" "351 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 -732] 0.15"
+			"vaxis" "[0 0 -1 195.035] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53586"
+			"plane" "(567 -44 547) (567 30.8156 643.656) (567 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "567 -44 547"
+				"v" "567 30.8156 643.656"
+				"v" "567 38.0926 638.207"
+				"v" "567 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 36] 0.15"
+			"vaxis" "[0 0 -1 195.037] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53585"
+			"plane" "(351 -44 547) (351 30.816 643.655) (567 30.8156 643.656)"
+			vertices_plus
+			{
+				"v" "351 -44 547"
+				"v" "351 30.816 643.655"
+				"v" "567 30.8156 643.656"
+				"v" "567 -44 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -114.667] 0.15"
+			"vaxis" "[0 0 -1 195.039] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53584"
+			"plane" "(567 38.0926 638.207) (567 30.8156 643.656) (351 30.816 643.655)"
+			vertices_plus
+			{
+				"v" "567 38.0926 638.207"
+				"v" "567 30.8156 643.656"
+				"v" "351 30.816 643.655"
+				"v" "351 38.0926 638.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -114.667] 0.15"
+			"vaxis" "[0 -1 0 253.946] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "396982"
+		side
+		{
+			"id" "53595"
+			"plane" "(-129 -32 547) (-129 -44 547) (87 -44 547)"
+			vertices_plus
+			{
+				"v" "-129 -32 547"
+				"v" "-129 -44 547"
+				"v" "87 -44 547"
+				"v" "87 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 860] 0.15"
+			"vaxis" "[0 -1 0 -213.333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53594"
+			"plane" "(87 -32 547) (87 38.0926 638.207) (-129 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "87 -32 547"
+				"v" "87 38.0926 638.207"
+				"v" "-129 38.0926 638.207"
+				"v" "-129 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 561.291] 0.155"
+			"vaxis" "[0 0 -1 21.4648] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53593"
+			"plane" "(-129 38.0926 638.207) (-129 30.816 643.655) (-129 -44 547)"
+			vertices_plus
+			{
+				"v" "-129 38.0926 638.207"
+				"v" "-129 30.816 643.655"
+				"v" "-129 -44 547"
+				"v" "-129 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 -732] 0.15"
+			"vaxis" "[0 0 -1 195.035] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53592"
+			"plane" "(87 -44 547) (87 30.8156 643.656) (87 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "87 -44 547"
+				"v" "87 30.8156 643.656"
+				"v" "87 38.0926 638.207"
+				"v" "87 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 36] 0.15"
+			"vaxis" "[0 0 -1 195.037] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53591"
+			"plane" "(-129 -44 547) (-129 30.816 643.655) (87 30.8156 643.656)"
+			vertices_plus
+			{
+				"v" "-129 -44 547"
+				"v" "-129 30.816 643.655"
+				"v" "87 30.8156 643.656"
+				"v" "87 -44 547"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 3.039] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53590"
+			"plane" "(87 38.0926 638.207) (87 30.8156 643.656) (-129 30.816 643.655)"
+			vertices_plus
+			{
+				"v" "87 38.0926 638.207"
+				"v" "87 30.8156 643.656"
+				"v" "-129 30.816 643.655"
+				"v" "-129 38.0926 638.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 -1 0 253.946] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "394809"
+		side
+		{
+			"id" "53601"
+			"plane" "(87 -152 701) (-129 -152 701) (-129 74 701)"
+			vertices_plus
+			{
+				"v" "87 -152 701"
+				"v" "-129 -152 701"
+				"v" "-129 74 701"
+				"v" "87 74 701"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1404] 0.15"
+			"vaxis" "[1 0 0 -320] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53600"
+			"plane" "(-129 -152 404.917) (-129 -152 701) (87 -152 701)"
+			vertices_plus
+			{
+				"v" "-129 -152 404.917"
+				"v" "-129 -152 701"
+				"v" "87 -152 701"
+				"v" "87 -152 404.917"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 244] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53599"
+			"plane" "(-129 74 701) (-129 -152 701) (-129 -152 404.919)"
+			vertices_plus
+			{
+				"v" "-129 74 701"
+				"v" "-129 -152 701"
+				"v" "-129 -152 404.919"
+				"v" "-129 74 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1092] 0.25"
+			"vaxis" "[0 0 -1 32] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53598"
+			"plane" "(87 -152 404.916) (87 -152 701) (87 74 701)"
+			vertices_plus
+			{
+				"v" "87 -152 404.916"
+				"v" "87 -152 701"
+				"v" "87 74 701"
+				"v" "87 74 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 836] 0.25"
+			"vaxis" "[0 0 -1 -96] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53597"
+			"plane" "(87 74 699) (87 74 701) (-129 74 701)"
+			vertices_plus
+			{
+				"v" "87 74 699"
+				"v" "87 74 701"
+				"v" "-129 74 701"
+				"v" "-129 74 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 8] 0.25"
+			"vaxis" "[0 0 -1 8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53596"
+			"plane" "(-129 -152 404.914) (87 -152 404.914) (87 74 699)"
+			vertices_plus
+			{
+				"v" "-129 -152 404.914"
+				"v" "87 -152 404.914"
+				"v" "87 74 699"
+				"v" "-129 74 699"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 178.739] 1.15"
+			"vaxis" "[0 0 -1 238] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397514"
+		side
+		{
+			"id" "53607"
+			"plane" "(327 -152 705) (111 -152 705) (111 74 705)"
+			vertices_plus
+			{
+				"v" "327 -152 705"
+				"v" "111 -152 705"
+				"v" "111 74 705"
+				"v" "327 74 705"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1404] 0.15"
+			"vaxis" "[1 0 0 -1920] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53606"
+			"plane" "(111 -152 408.917) (111 -152 705) (327 -152 705)"
+			vertices_plus
+			{
+				"v" "111 -152 408.917"
+				"v" "111 -152 705"
+				"v" "327 -152 705"
+				"v" "327 -152 408.917"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 1204] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53605"
+			"plane" "(111 74 705) (111 -152 705) (111 -152 408.919)"
+			vertices_plus
+			{
+				"v" "111 74 705"
+				"v" "111 -152 705"
+				"v" "111 -152 408.919"
+				"v" "111 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1092] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53604"
+			"plane" "(327 -152 408.916) (327 -152 705) (327 74 705)"
+			vertices_plus
+			{
+				"v" "327 -152 408.916"
+				"v" "327 -152 705"
+				"v" "327 74 705"
+				"v" "327 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 836] 0.25"
+			"vaxis" "[0 0 -1 -80] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53603"
+			"plane" "(327 74 703) (327 74 705) (111 74 705)"
+			vertices_plus
+			{
+				"v" "327 74 703"
+				"v" "327 74 705"
+				"v" "111 74 705"
+				"v" "111 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 -952] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53602"
+			"plane" "(111 -152 408.914) (327 -152 408.914) (327 74 703)"
+			vertices_plus
+			{
+				"v" "111 -152 408.914"
+				"v" "327 -152 408.914"
+				"v" "327 74 703"
+				"v" "111 74 703"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 -29.9566] 1.15"
+			"vaxis" "[0 0 -1 245.273] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397563"
+		side
+		{
+			"id" "53613"
+			"plane" "(567 -152 705) (351 -152 705) (351 74 705)"
+			vertices_plus
+			{
+				"v" "567 -152 705"
+				"v" "351 -152 705"
+				"v" "351 74 705"
+				"v" "567 74 705"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1404] 0.15"
+			"vaxis" "[1 0 0 -1472] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53612"
+			"plane" "(351 -152 408.917) (351 -152 705) (567 -152 705)"
+			vertices_plus
+			{
+				"v" "351 -152 408.917"
+				"v" "351 -152 705"
+				"v" "567 -152 705"
+				"v" "567 -152 408.917"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 116] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53611"
+			"plane" "(351 74 705) (351 -152 705) (351 -152 408.919)"
+			vertices_plus
+			{
+				"v" "351 74 705"
+				"v" "351 -152 705"
+				"v" "351 -152 408.919"
+				"v" "351 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1092] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53610"
+			"plane" "(567 -152 408.916) (567 -152 705) (567 74 705)"
+			vertices_plus
+			{
+				"v" "567 -152 408.916"
+				"v" "567 -152 705"
+				"v" "567 74 705"
+				"v" "567 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 836] 0.25"
+			"vaxis" "[0 0 -1 -80] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53609"
+			"plane" "(567 74 703) (567 74 705) (351 74 705)"
+			vertices_plus
+			{
+				"v" "567 74 703"
+				"v" "567 74 705"
+				"v" "351 74 705"
+				"v" "351 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 -1912] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53608"
+			"plane" "(351 -152 408.914) (567 -152 408.914) (567 74 703)"
+			vertices_plus
+			{
+				"v" "351 -152 408.914"
+				"v" "567 -152 408.914"
+				"v" "567 74 703"
+				"v" "351 74 703"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 -238.652] 1.15"
+			"vaxis" "[0 0 -1 245.273] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397574"
+		side
+		{
+			"id" "53619"
+			"plane" "(807 -152 705) (591 -152 705) (591 74 705)"
+			vertices_plus
+			{
+				"v" "807 -152 705"
+				"v" "591 -152 705"
+				"v" "591 74 705"
+				"v" "807 74 705"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1404] 0.15"
+			"vaxis" "[1 0 0 -1024] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53618"
+			"plane" "(591 -152 408.917) (591 -152 705) (807 -152 705)"
+			vertices_plus
+			{
+				"v" "591 -152 408.917"
+				"v" "591 -152 705"
+				"v" "807 -152 705"
+				"v" "807 -152 408.917"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 1076] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53617"
+			"plane" "(591 74 705) (591 -152 705) (591 -152 408.919)"
+			vertices_plus
+			{
+				"v" "591 74 705"
+				"v" "591 -152 705"
+				"v" "591 -152 408.919"
+				"v" "591 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1092] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53616"
+			"plane" "(807 -152 408.916) (807 -152 705) (807 74 705)"
+			vertices_plus
+			{
+				"v" "807 -152 408.916"
+				"v" "807 -152 705"
+				"v" "807 74 705"
+				"v" "807 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 836] 0.25"
+			"vaxis" "[0 0 -1 -80] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53615"
+			"plane" "(807 74 703) (807 74 705) (591 74 705)"
+			vertices_plus
+			{
+				"v" "807 74 703"
+				"v" "807 74 705"
+				"v" "591 74 705"
+				"v" "591 74 703"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 -824] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53614"
+			"plane" "(591 -152 408.914) (807 -152 408.914) (807 74 703)"
+			vertices_plus
+			{
+				"v" "591 -152 408.914"
+				"v" "807 -152 408.914"
+				"v" "807 74 703"
+				"v" "591 74 703"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 -191.348] 1.15"
+			"vaxis" "[0 0 -1 245.273] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "386646"
+		side
+		{
+			"id" "53624"
+			"plane" "(820 99 700) (820 -140 700) (807 -140 700)"
+			vertices_plus
+			{
+				"v" "820 99 700"
+				"v" "820 -140 700"
+				"v" "807 -140 700"
+				"v" "807 99 700"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1324] 0.15"
+			"vaxis" "[1 0 0 -416] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53623"
+			"plane" "(820 -140 389) (807 -140 389) (807 -140 700)"
+			vertices_plus
+			{
+				"v" "820 -140 389"
+				"v" "807 -140 389"
+				"v" "807 -140 700"
+				"v" "820 -140 700"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 1940] 0.25"
+			"vaxis" "[0 0 -1 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53622"
+			"plane" "(820 99 700) (807 99 700) (807 -140 389)"
+			vertices_plus
+			{
+				"v" "820 99 700"
+				"v" "807 99 700"
+				"v" "807 -140 389"
+				"v" "820 -140 389"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 1936] 0.25"
+			"vaxis" "[0 0 -1 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53621"
+			"plane" "(807 -140 389) (807 99 700) (807 -140 700)"
+			vertices_plus
+			{
+				"v" "807 -140 389"
+				"v" "807 99 700"
+				"v" "807 -140 700"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1044] 0.25"
+			"vaxis" "[0 0 -1 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53620"
+			"plane" "(820 -140 700) (820 99 700) (820 -140 389)"
+			vertices_plus
+			{
+				"v" "820 -140 700"
+				"v" "820 99 700"
+				"v" "820 -140 389"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 788] 0.25"
+			"vaxis" "[0 0 -1 -100] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397576"
+		side
+		{
+			"id" "53629"
+			"plane" "(591 99 699) (591 -140 699) (567 -140 699)"
+			vertices_plus
+			{
+				"v" "591 99 699"
+				"v" "591 -140 699"
+				"v" "567 -140 699"
+				"v" "567 99 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1324] 0.15"
+			"vaxis" "[1 0 0 -944] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53628"
+			"plane" "(591 -140 388) (567 -140 388) (567 -140 699)"
+			vertices_plus
+			{
+				"v" "591 -140 388"
+				"v" "567 -140 388"
+				"v" "567 -140 699"
+				"v" "591 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 1028] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53627"
+			"plane" "(591 99 699) (567 99 699) (567 -140 388)"
+			vertices_plus
+			{
+				"v" "591 99 699"
+				"v" "567 99 699"
+				"v" "567 -140 388"
+				"v" "591 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 1024] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53626"
+			"plane" "(567 -140 388) (567 99 699) (567 -140 699)"
+			vertices_plus
+			{
+				"v" "567 -140 388"
+				"v" "567 99 699"
+				"v" "567 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1044] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53625"
+			"plane" "(591 -140 699) (591 99 699) (591 -140 388)"
+			vertices_plus
+			{
+				"v" "591 -140 699"
+				"v" "591 99 699"
+				"v" "591 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 788] 0.25"
+			"vaxis" "[0 0 -1 -104] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397564"
+		side
+		{
+			"id" "53634"
+			"plane" "(351 99 699) (351 -140 699) (327 -140 699)"
+			vertices_plus
+			{
+				"v" "351 99 699"
+				"v" "351 -140 699"
+				"v" "327 -140 699"
+				"v" "327 99 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1324] 0.15"
+			"vaxis" "[1 0 0 -1392] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53633"
+			"plane" "(351 -140 388) (327 -140 388) (327 -140 699)"
+			vertices_plus
+			{
+				"v" "351 -140 388"
+				"v" "327 -140 388"
+				"v" "327 -140 699"
+				"v" "351 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 68] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53632"
+			"plane" "(351 99 699) (327 99 699) (327 -140 388)"
+			vertices_plus
+			{
+				"v" "351 99 699"
+				"v" "327 99 699"
+				"v" "327 -140 388"
+				"v" "351 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 64] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53631"
+			"plane" "(327 -140 388) (327 99 699) (327 -140 699)"
+			vertices_plus
+			{
+				"v" "327 -140 388"
+				"v" "327 99 699"
+				"v" "327 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1044] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53630"
+			"plane" "(351 -140 699) (351 99 699) (351 -140 388)"
+			vertices_plus
+			{
+				"v" "351 -140 699"
+				"v" "351 99 699"
+				"v" "351 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 788] 0.25"
+			"vaxis" "[0 0 -1 -104] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397533"
+		side
+		{
+			"id" "53640"
+			"plane" "(111 -32 547) (111 -44 547) (327 -44 547)"
+			vertices_plus
+			{
+				"v" "111 -32 547"
+				"v" "111 -44 547"
+				"v" "327 -44 547"
+				"v" "327 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -740] 0.15"
+			"vaxis" "[0 -1 0 -213.333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53639"
+			"plane" "(327 -32 547) (327 38.0926 638.207) (111 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "327 -32 547"
+				"v" "327 38.0926 638.207"
+				"v" "111 38.0926 638.207"
+				"v" "111 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 61.6773] 0.155"
+			"vaxis" "[0 0 -1 21.4648] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53638"
+			"plane" "(111 38.0926 638.207) (111 30.816 643.655) (111 -44 547)"
+			vertices_plus
+			{
+				"v" "111 38.0926 638.207"
+				"v" "111 30.816 643.655"
+				"v" "111 -44 547"
+				"v" "111 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 -732] 0.15"
+			"vaxis" "[0 0 -1 195.035] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53637"
+			"plane" "(327 -44 547) (327 30.8156 643.656) (327 38.0926 638.207)"
+			vertices_plus
+			{
+				"v" "327 -44 547"
+				"v" "327 30.8156 643.656"
+				"v" "327 38.0926 638.207"
+				"v" "327 -32 547"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 1 0 36] 0.15"
+			"vaxis" "[0 0 -1 195.037] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53636"
+			"plane" "(111 -44 547) (111 30.816 643.655) (327 30.8156 643.656)"
+			vertices_plus
+			{
+				"v" "111 -44 547"
+				"v" "111 30.816 643.655"
+				"v" "327 30.8156 643.656"
+				"v" "327 -44 547"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 -50.667] 0.15"
+			"vaxis" "[0 0 -1 3.039] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53635"
+			"plane" "(327 38.0926 638.207) (327 30.8156 643.656) (111 30.816 643.655)"
+			vertices_plus
+			{
+				"v" "327 38.0926 638.207"
+				"v" "327 30.8156 643.656"
+				"v" "111 30.816 643.655"
+				"v" "111 38.0926 638.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 -562.667] 0.15"
+			"vaxis" "[0 -1 0 253.946] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "391046"
+		side
+		{
+			"id" "53645"
+			"plane" "(111 99 699) (111 -140 699) (87 -140 699)"
+			vertices_plus
+			{
+				"v" "111 99 699"
+				"v" "111 -140 699"
+				"v" "87 -140 699"
+				"v" "87 99 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1324] 0.15"
+			"vaxis" "[1 0 0 208] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53644"
+			"plane" "(111 -140 388) (87 -140 388) (87 -140 699)"
+			vertices_plus
+			{
+				"v" "111 -140 388"
+				"v" "87 -140 388"
+				"v" "87 -140 699"
+				"v" "111 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -892] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53643"
+			"plane" "(111 99 699) (87 99 699) (87 -140 388)"
+			vertices_plus
+			{
+				"v" "111 99 699"
+				"v" "87 99 699"
+				"v" "87 -140 388"
+				"v" "111 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -896] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53642"
+			"plane" "(87 -140 388) (87 99 699) (87 -140 699)"
+			vertices_plus
+			{
+				"v" "87 -140 388"
+				"v" "87 99 699"
+				"v" "87 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1044] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53641"
+			"plane" "(111 -140 699) (111 99 699) (111 -140 388)"
+			vertices_plus
+			{
+				"v" "111 -140 699"
+				"v" "111 99 699"
+				"v" "111 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 788] 0.25"
+			"vaxis" "[0 0 -1 -104] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "386628"
+		side
+		{
+			"id" "53650"
+			"plane" "(-129 99 699) (-129 -140 699) (-141 -140 699)"
+			vertices_plus
+			{
+				"v" "-129 99 699"
+				"v" "-129 -140 699"
+				"v" "-141 -140 699"
+				"v" "-141 99 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1324] 0.15"
+			"vaxis" "[1 0 0 -240] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53649"
+			"plane" "(-129 -140 388) (-141 -140 388) (-141 -140 699)"
+			vertices_plus
+			{
+				"v" "-129 -140 388"
+				"v" "-141 -140 388"
+				"v" "-141 -140 699"
+				"v" "-129 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 196] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53648"
+			"plane" "(-129 99 699) (-141 99 699) (-141 -140 388)"
+			vertices_plus
+			{
+				"v" "-129 99 699"
+				"v" "-141 99 699"
+				"v" "-141 -140 388"
+				"v" "-129 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 192] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53647"
+			"plane" "(-141 -140 388) (-141 99 699) (-141 -140 699)"
+			vertices_plus
+			{
+				"v" "-141 -140 388"
+				"v" "-141 99 699"
+				"v" "-141 -140 699"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 1044] 0.25"
+			"vaxis" "[0 0 -1 24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53646"
+			"plane" "(-129 -140 699) (-129 99 699) (-129 -140 388)"
+			vertices_plus
+			{
+				"v" "-129 -140 699"
+				"v" "-129 99 699"
+				"v" "-129 -140 388"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 1 0 788] 0.25"
+			"vaxis" "[0 0 -1 -104] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397613"
+		side
+		{
+			"id" "53655"
+			"plane" "(-1101 579 709) (-1089 579 709) (-1089 339 709)"
+			vertices_plus
+			{
+				"v" "-1101 579 709"
+				"v" "-1089 579 709"
+				"v" "-1089 339 709"
+				"v" "-1101 339 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 148] 0.15"
+			"vaxis" "[1 0 0 16] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53654"
+			"plane" "(-1101 579 709) (-1101 579 398) (-1089 579 398)"
+			vertices_plus
+			{
+				"v" "-1101 579 709"
+				"v" "-1101 579 398"
+				"v" "-1089 579 398"
+				"v" "-1089 579 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -60] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53653"
+			"plane" "(-1101 579 398) (-1101 339 709) (-1089 339 709)"
+			vertices_plus
+			{
+				"v" "-1101 579 398"
+				"v" "-1101 339 709"
+				"v" "-1089 339 709"
+				"v" "-1089 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -1600] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53652"
+			"plane" "(-1101 339 709) (-1101 579 398) (-1101 579 709)"
+			vertices_plus
+			{
+				"v" "-1101 339 709"
+				"v" "-1101 579 398"
+				"v" "-1101 579 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 748] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53651"
+			"plane" "(-1089 339 709) (-1089 579 709) (-1089 579 398)"
+			vertices_plus
+			{
+				"v" "-1089 339 709"
+				"v" "-1089 579 709"
+				"v" "-1089 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 492] 0.25"
+			"vaxis" "[0 0 -1 -64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397611"
+		side
+		{
+			"id" "53661"
+			"plane" "(-873 470 556) (-873 482 556) (-1089 482 556)"
+			vertices_plus
+			{
+				"v" "-873 470 556"
+				"v" "-873 482 556"
+				"v" "-1089 482 556"
+				"v" "-1089 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 92] 0.15"
+			"vaxis" "[0 1 0 -61.3333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53660"
+			"plane" "(-1089 470 556) (-1089 399.907 647.207) (-873 399.907 647.207)"
+			vertices_plus
+			{
+				"v" "-1089 470 556"
+				"v" "-1089 399.907 647.207"
+				"v" "-873 399.907 647.207"
+				"v" "-873 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -512.258] 0.155"
+			"vaxis" "[0 0 -1 79.5294] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53659"
+			"plane" "(-1089 470 556) (-1089 482 556) (-1089 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-1089 470 556"
+				"v" "-1089 482 556"
+				"v" "-1089 407.184 652.655"
+				"v" "-1089 399.907 647.207"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.964666] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53658"
+			"plane" "(-873 470 556) (-873 399.907 647.207) (-873 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-873 470 556"
+				"v" "-873 399.907 647.207"
+				"v" "-873 407.184 652.656"
+				"v" "-873 482 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[0 -1 0 908] 0.15"
+			"vaxis" "[0 0 -1 255.037] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53657"
+			"plane" "(-873 482 556) (-873 407.184 652.656) (-1089 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-873 482 556"
+				"v" "-873 407.184 652.656"
+				"v" "-1089 407.184 652.655"
+				"v" "-1089 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 -0.960677] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53656"
+			"plane" "(-1089 399.907 647.207) (-1089 407.184 652.655) (-873 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-1089 399.907 647.207"
+				"v" "-1089 407.184 652.655"
+				"v" "-873 407.184 652.656"
+				"v" "-873 399.907 647.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 269.333] 0.15"
+			"vaxis" "[0 1 0 -618.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397610"
+		side
+		{
+			"id" "53667"
+			"plane" "(-1089 590 413.916) (-1089 590 399) (-873 590 399)"
+			vertices_plus
+			{
+				"v" "-1089 590 413.916"
+				"v" "-1089 590 399"
+				"v" "-873 590 399"
+				"v" "-873 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -17.3333] 0.15"
+			"vaxis" "[0 0 -1 7.44833] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53666"
+			"plane" "(-873 519.907 490.207) (-873 590 399) (-1089 590 399)"
+			vertices_plus
+			{
+				"v" "-873 519.907 490.207"
+				"v" "-873 590 399"
+				"v" "-1089 590 399"
+				"v" "-1089 519.907 490.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -21.3333] 0.15"
+			"vaxis" "[0 0 -1 196.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53665"
+			"plane" "(-1089 527.184 495.655) (-1089 519.909 490.208) (-1089 590 399)"
+			vertices_plus
+			{
+				"v" "-1089 527.184 495.655"
+				"v" "-1089 519.909 490.208"
+				"v" "-1089 590 399"
+				"v" "-1089 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3683] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53664"
+			"plane" "(-873 527.184 495.656) (-873 590 413.918) (-873 590 399)"
+			vertices_plus
+			{
+				"v" "-873 527.184 495.656"
+				"v" "-873 590 413.918"
+				"v" "-873 590 399"
+				"v" "-873 519.908 490.208"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3703] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53663"
+			"plane" "(-1089 527.185 495.656) (-1089 590 413.916) (-873 590 413.916)"
+			vertices_plus
+			{
+				"v" "-1089 527.185 495.656"
+				"v" "-1089 590 413.916"
+				"v" "-873 590 413.916"
+				"v" "-873 527.185 495.656"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 40.3723] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53662"
+			"plane" "(-873 527.184 495.656) (-873 519.908 490.208) (-1089 519.908 490.208)"
+			vertices_plus
+			{
+				"v" "-873 527.184 495.656"
+				"v" "-873 519.908 490.208"
+				"v" "-1089 519.908 490.208"
+				"v" "-1089 527.184 495.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 269.333] 0.15"
+			"vaxis" "[0 1 0 -394.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397608"
+		side
+		{
+			"id" "53673"
+			"plane" "(-633 470 556) (-633 482 556) (-849 482 556)"
+			vertices_plus
+			{
+				"v" "-633 470 556"
+				"v" "-633 482 556"
+				"v" "-849 482 556"
+				"v" "-849 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 540] 0.15"
+			"vaxis" "[0 1 0 -61.3333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53672"
+			"plane" "(-849 470 556) (-849 399.907 647.207) (-633 399.907 647.207)"
+			vertices_plus
+			{
+				"v" "-849 470 556"
+				"v" "-849 399.907 647.207"
+				"v" "-633 399.907 647.207"
+				"v" "-633 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -1011.87] 0.155"
+			"vaxis" "[0 0 -1 79.5294] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53671"
+			"plane" "(-849 470 556) (-849 482 556) (-849 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-849 470 556"
+				"v" "-849 482 556"
+				"v" "-849 407.184 652.655"
+				"v" "-849 399.907 647.207"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.964666] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53670"
+			"plane" "(-633 470 556) (-633 399.907 647.207) (-633 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-633 470 556"
+				"v" "-633 399.907 647.207"
+				"v" "-633 407.184 652.656"
+				"v" "-633 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.962656] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53669"
+			"plane" "(-633 482 556) (-633 407.184 652.656) (-849 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-633 482 556"
+				"v" "-633 407.184 652.656"
+				"v" "-849 407.184 652.655"
+				"v" "-849 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 -0.960677] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53668"
+			"plane" "(-849 399.907 647.207) (-849 407.184 652.655) (-633 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-849 399.907 647.207"
+				"v" "-849 407.184 652.655"
+				"v" "-633 407.184 652.656"
+				"v" "-633 399.907 647.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 717.333] 0.15"
+			"vaxis" "[0 1 0 -618.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397606"
+		side
+		{
+			"id" "53679"
+			"plane" "(-849 590 413.916) (-849 590 399) (-633 590 399)"
+			vertices_plus
+			{
+				"v" "-849 590 413.916"
+				"v" "-849 590 399"
+				"v" "-633 590 399"
+				"v" "-633 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -17.3333] 0.15"
+			"vaxis" "[0 0 -1 7.44833] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53678"
+			"plane" "(-633 519.907 490.207) (-633 590 399) (-849 590 399)"
+			vertices_plus
+			{
+				"v" "-633 519.907 490.207"
+				"v" "-633 590 399"
+				"v" "-849 590 399"
+				"v" "-849 519.907 490.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -469.333] 0.15"
+			"vaxis" "[0 0 -1 196.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53677"
+			"plane" "(-849 527.184 495.655) (-849 519.909 490.208) (-849 590 399)"
+			vertices_plus
+			{
+				"v" "-849 527.184 495.655"
+				"v" "-849 519.909 490.208"
+				"v" "-849 590 399"
+				"v" "-849 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3683] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53676"
+			"plane" "(-633 527.184 495.656) (-633 590 413.918) (-633 590 399)"
+			vertices_plus
+			{
+				"v" "-633 527.184 495.656"
+				"v" "-633 590 413.918"
+				"v" "-633 590 399"
+				"v" "-633 519.908 490.208"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3703] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53675"
+			"plane" "(-849 527.185 495.656) (-849 590 413.916) (-633 590 413.916)"
+			vertices_plus
+			{
+				"v" "-849 527.185 495.656"
+				"v" "-849 590 413.916"
+				"v" "-633 590 413.916"
+				"v" "-633 527.185 495.656"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 40.3723] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53674"
+			"plane" "(-633 527.184 495.656) (-633 519.908 490.208) (-849 519.908 490.208)"
+			vertices_plus
+			{
+				"v" "-633 527.184 495.656"
+				"v" "-633 519.908 490.208"
+				"v" "-849 519.908 490.208"
+				"v" "-849 527.184 495.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 717.333] 0.15"
+			"vaxis" "[0 1 0 -394.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397609"
+		side
+		{
+			"id" "53684"
+			"plane" "(-873 579 709) (-849 579 709) (-849 339 709)"
+			vertices_plus
+			{
+				"v" "-873 579 709"
+				"v" "-849 579 709"
+				"v" "-849 339 709"
+				"v" "-873 339 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 20] 0.15"
+			"vaxis" "[1 0 0 16] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53683"
+			"plane" "(-873 579 709) (-873 579 398) (-849 579 398)"
+			vertices_plus
+			{
+				"v" "-873 579 709"
+				"v" "-873 579 398"
+				"v" "-849 579 398"
+				"v" "-849 579 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -60] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53682"
+			"plane" "(-873 579 398) (-873 339 709) (-849 339 709)"
+			vertices_plus
+			{
+				"v" "-873 579 398"
+				"v" "-873 339 709"
+				"v" "-849 339 709"
+				"v" "-849 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -640] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53681"
+			"plane" "(-873 339 709) (-873 579 398) (-873 579 709)"
+			vertices_plus
+			{
+				"v" "-873 339 709"
+				"v" "-873 579 398"
+				"v" "-873 579 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 748] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53680"
+			"plane" "(-849 339 709) (-849 579 709) (-849 579 398)"
+			vertices_plus
+			{
+				"v" "-849 339 709"
+				"v" "-849 579 709"
+				"v" "-849 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 492] 0.25"
+			"vaxis" "[0 0 -1 -64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397602"
+		side
+		{
+			"id" "53690"
+			"plane" "(-393 470 556) (-393 482 556) (-609 482 556)"
+			vertices_plus
+			{
+				"v" "-393 470 556"
+				"v" "-393 482 556"
+				"v" "-609 482 556"
+				"v" "-609 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 988] 0.15"
+			"vaxis" "[0 1 0 -61.3333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53689"
+			"plane" "(-609 470 556) (-609 399.907 647.207) (-393 399.907 647.207)"
+			vertices_plus
+			{
+				"v" "-609 470 556"
+				"v" "-609 399.907 647.207"
+				"v" "-393 399.907 647.207"
+				"v" "-393 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -487.484] 0.155"
+			"vaxis" "[0 0 -1 79.5294] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53688"
+			"plane" "(-609 470 556) (-609 482 556) (-609 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-609 470 556"
+				"v" "-609 482 556"
+				"v" "-609 407.184 652.655"
+				"v" "-609 399.907 647.207"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.964666] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53687"
+			"plane" "(-393 470 556) (-393 399.907 647.207) (-393 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-393 470 556"
+				"v" "-393 399.907 647.207"
+				"v" "-393 407.184 652.656"
+				"v" "-393 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.962656] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53686"
+			"plane" "(-393 482 556) (-393 407.184 652.656) (-609 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-393 482 556"
+				"v" "-393 407.184 652.656"
+				"v" "-609 407.184 652.655"
+				"v" "-609 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 -0.960677] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53685"
+			"plane" "(-609 399.907 647.207) (-609 407.184 652.655) (-393 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-609 399.907 647.207"
+				"v" "-609 407.184 652.655"
+				"v" "-393 407.184 652.656"
+				"v" "-393 399.907 647.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 141.333] 0.15"
+			"vaxis" "[0 1 0 -618.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397605"
+		side
+		{
+			"id" "53695"
+			"plane" "(-633 579 709) (-609 579 709) (-609 339 709)"
+			vertices_plus
+			{
+				"v" "-633 579 709"
+				"v" "-609 579 709"
+				"v" "-609 339 709"
+				"v" "-633 339 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 20] 0.15"
+			"vaxis" "[1 0 0 16] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53694"
+			"plane" "(-633 579 709) (-633 579 398) (-609 579 398)"
+			vertices_plus
+			{
+				"v" "-633 579 709"
+				"v" "-633 579 398"
+				"v" "-609 579 398"
+				"v" "-609 579 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -60] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53693"
+			"plane" "(-633 579 398) (-633 339 709) (-609 339 709)"
+			vertices_plus
+			{
+				"v" "-633 579 398"
+				"v" "-633 339 709"
+				"v" "-609 339 709"
+				"v" "-609 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -1728] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53692"
+			"plane" "(-633 339 709) (-633 579 398) (-633 579 709)"
+			vertices_plus
+			{
+				"v" "-633 339 709"
+				"v" "-633 579 398"
+				"v" "-633 579 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 748] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53691"
+			"plane" "(-609 339 709) (-609 579 709) (-609 579 398)"
+			vertices_plus
+			{
+				"v" "-609 339 709"
+				"v" "-609 579 709"
+				"v" "-609 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 492] 0.25"
+			"vaxis" "[0 0 -1 -64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397604"
+		side
+		{
+			"id" "53701"
+			"plane" "(-609 590 413.916) (-609 590 399) (-393 590 399)"
+			vertices_plus
+			{
+				"v" "-609 590 413.916"
+				"v" "-609 590 399"
+				"v" "-393 590 399"
+				"v" "-393 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -17.3333] 0.15"
+			"vaxis" "[0 0 -1 7.44833] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53700"
+			"plane" "(-393 519.907 490.207) (-393 590 399) (-609 590 399)"
+			vertices_plus
+			{
+				"v" "-393 519.907 490.207"
+				"v" "-393 590 399"
+				"v" "-609 590 399"
+				"v" "-609 519.907 490.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -917.333] 0.15"
+			"vaxis" "[0 0 -1 196.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53699"
+			"plane" "(-609 527.184 495.655) (-609 519.909 490.208) (-609 590 399)"
+			vertices_plus
+			{
+				"v" "-609 527.184 495.655"
+				"v" "-609 519.909 490.208"
+				"v" "-609 590 399"
+				"v" "-609 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3683] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53698"
+			"plane" "(-393 527.184 495.656) (-393 590 413.918) (-393 590 399)"
+			vertices_plus
+			{
+				"v" "-393 527.184 495.656"
+				"v" "-393 590 413.918"
+				"v" "-393 590 399"
+				"v" "-393 519.908 490.208"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3703] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53697"
+			"plane" "(-609 527.185 495.656) (-609 590 413.916) (-393 590 413.916)"
+			vertices_plus
+			{
+				"v" "-609 527.185 495.656"
+				"v" "-609 590 413.916"
+				"v" "-393 590 413.916"
+				"v" "-393 527.185 495.656"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 40.3723] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53696"
+			"plane" "(-393 527.184 495.656) (-393 519.908 490.208) (-609 519.908 490.208)"
+			vertices_plus
+			{
+				"v" "-393 527.184 495.656"
+				"v" "-393 519.908 490.208"
+				"v" "-609 519.908 490.208"
+				"v" "-609 527.184 495.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 141.333] 0.15"
+			"vaxis" "[0 1 0 -394.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397598"
+		side
+		{
+			"id" "53707"
+			"plane" "(-369 590 413.916) (-369 590 399) (-153 590 399)"
+			vertices_plus
+			{
+				"v" "-369 590 413.916"
+				"v" "-369 590 399"
+				"v" "-153 590 399"
+				"v" "-153 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -17.3333] 0.15"
+			"vaxis" "[0 0 -1 7.44833] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53706"
+			"plane" "(-153 519.907 490.207) (-153 590 399) (-369 590 399)"
+			vertices_plus
+			{
+				"v" "-153 519.907 490.207"
+				"v" "-153 590 399"
+				"v" "-369 590 399"
+				"v" "-369 519.907 490.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -341.333] 0.15"
+			"vaxis" "[0 0 -1 196.049] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53705"
+			"plane" "(-369 527.184 495.655) (-369 519.909 490.208) (-369 590 399)"
+			vertices_plus
+			{
+				"v" "-369 527.184 495.655"
+				"v" "-369 519.909 490.208"
+				"v" "-369 590 399"
+				"v" "-369 590 413.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3683] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53704"
+			"plane" "(-153 527.184 495.656) (-153 590 413.918) (-153 590 399)"
+			vertices_plus
+			{
+				"v" "-153 527.184 495.656"
+				"v" "-153 590 413.918"
+				"v" "-153 590 399"
+				"v" "-153 519.908 490.208"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 44] 0.15"
+			"vaxis" "[0 0 -1 40.3703] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53703"
+			"plane" "(-369 527.185 495.656) (-369 590 413.916) (-153 590 413.916)"
+			vertices_plus
+			{
+				"v" "-369 527.185 495.656"
+				"v" "-369 590 413.916"
+				"v" "-153 590 413.916"
+				"v" "-153 527.185 495.656"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 40.3723] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53702"
+			"plane" "(-153 527.184 495.656) (-153 519.908 490.208) (-369 519.908 490.208)"
+			vertices_plus
+			{
+				"v" "-153 527.184 495.656"
+				"v" "-153 519.908 490.208"
+				"v" "-369 519.908 490.208"
+				"v" "-369 527.184 495.656"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 589.333] 0.15"
+			"vaxis" "[0 1 0 -394.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397599"
+		side
+		{
+			"id" "53713"
+			"plane" "(-153 470 556) (-153 482 556) (-369 482 556)"
+			vertices_plus
+			{
+				"v" "-153 470 556"
+				"v" "-153 482 556"
+				"v" "-369 482 556"
+				"v" "-369 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 412] 0.15"
+			"vaxis" "[0 1 0 -61.3333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "3"
+		}
+		side
+		{
+			"id" "53712"
+			"plane" "(-369 470 556) (-369 399.907 647.207) (-153 399.907 647.207)"
+			vertices_plus
+			{
+				"v" "-369 470 556"
+				"v" "-369 399.907 647.207"
+				"v" "-153 399.907 647.207"
+				"v" "-153 470 556"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[-1 0 0 -987.096] 0.155"
+			"vaxis" "[0 0 -1 79.5294] 0.155"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53711"
+			"plane" "(-369 470 556) (-369 482 556) (-369 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-369 470 556"
+				"v" "-369 482 556"
+				"v" "-369 407.184 652.655"
+				"v" "-369 399.907 647.207"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.964666] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53710"
+			"plane" "(-153 470 556) (-153 399.907 647.207) (-153 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-153 470 556"
+				"v" "-153 399.907 647.207"
+				"v" "-153 407.184 652.656"
+				"v" "-153 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 12] 0.15"
+			"vaxis" "[0 0 -1 -0.962656] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53709"
+			"plane" "(-153 482 556) (-153 407.184 652.656) (-369 407.184 652.655)"
+			vertices_plus
+			{
+				"v" "-153 482 556"
+				"v" "-153 407.184 652.656"
+				"v" "-369 407.184 652.655"
+				"v" "-369 482 556"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[1 0 0 13.3333] 0.15"
+			"vaxis" "[0 0 -1 -0.960677] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53708"
+			"plane" "(-369 399.907 647.207) (-369 407.184 652.655) (-153 407.184 652.656)"
+			vertices_plus
+			{
+				"v" "-369 399.907 647.207"
+				"v" "-369 407.184 652.655"
+				"v" "-153 407.184 652.656"
+				"v" "-153 399.907 647.207"
+			}
+			"material" "BAZAAR/STONE_WALLSLABS"
+			"uaxis" "[1 0 0 589.333] 0.15"
+			"vaxis" "[0 1 0 -618.053] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397601"
+		side
+		{
+			"id" "53718"
+			"plane" "(-393 579 709) (-369 579 709) (-369 339 709)"
+			vertices_plus
+			{
+				"v" "-393 579 709"
+				"v" "-369 579 709"
+				"v" "-369 339 709"
+				"v" "-393 339 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 20] 0.15"
+			"vaxis" "[1 0 0 16.0034] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53717"
+			"plane" "(-393 579 709) (-393 579 398) (-369 579 398)"
+			vertices_plus
+			{
+				"v" "-393 579 709"
+				"v" "-393 579 398"
+				"v" "-369 579 398"
+				"v" "-369 579 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -60] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53716"
+			"plane" "(-393 579 398) (-393 339 709) (-369 339 709)"
+			vertices_plus
+			{
+				"v" "-393 579 398"
+				"v" "-393 339 709"
+				"v" "-369 339 709"
+				"v" "-369 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -768] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53715"
+			"plane" "(-393 339 709) (-393 579 398) (-393 579 709)"
+			vertices_plus
+			{
+				"v" "-393 339 709"
+				"v" "-393 579 398"
+				"v" "-393 579 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 748] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53714"
+			"plane" "(-369 339 709) (-369 579 709) (-369 579 398)"
+			vertices_plus
+			{
+				"v" "-369 339 709"
+				"v" "-369 579 709"
+				"v" "-369 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 492] 0.25"
+			"vaxis" "[0 0 -1 -64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397597"
+		side
+		{
+			"id" "53723"
+			"plane" "(-153 579 709) (-141 579 709) (-141 339 709)"
+			vertices_plus
+			{
+				"v" "-153 579 709"
+				"v" "-141 579 709"
+				"v" "-141 339 709"
+				"v" "-153 339 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 148] 0.15"
+			"vaxis" "[1 0 0 1888] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53722"
+			"plane" "(-153 579 709) (-153 579 398) (-141 579 398)"
+			vertices_plus
+			{
+				"v" "-153 579 709"
+				"v" "-153 579 398"
+				"v" "-141 579 398"
+				"v" "-141 579 709"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -44] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53721"
+			"plane" "(-153 579 398) (-153 339 709) (-141 339 709)"
+			vertices_plus
+			{
+				"v" "-153 579 398"
+				"v" "-153 339 709"
+				"v" "-141 339 709"
+				"v" "-141 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[-1 0 0 -1904] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53720"
+			"plane" "(-153 339 709) (-153 579 398) (-153 579 709)"
+			vertices_plus
+			{
+				"v" "-153 339 709"
+				"v" "-153 579 398"
+				"v" "-153 579 709"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 748] 0.25"
+			"vaxis" "[0 0 -1 64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53719"
+			"plane" "(-141 339 709) (-141 579 709) (-141 579 398)"
+			vertices_plus
+			{
+				"v" "-141 339 709"
+				"v" "-141 579 709"
+				"v" "-141 579 398"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[0 -1 0 492] 0.25"
+			"vaxis" "[0 0 -1 -64] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397603"
+		side
+		{
+			"id" "53729"
+			"plane" "(-393 364 714) (-609 364 714) (-609 590 714)"
+			vertices_plus
+			{
+				"v" "-393 364 714"
+				"v" "-609 364 714"
+				"v" "-609 590 714"
+				"v" "-393 590 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 36] 0.15"
+			"vaxis" "[1 0 0 0] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53728"
+			"plane" "(-393 590 417.917) (-393 590 714) (-609 590 714)"
+			vertices_plus
+			{
+				"v" "-393 590 417.917"
+				"v" "-393 590 714"
+				"v" "-609 590 714"
+				"v" "-609 590 417.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53727"
+			"plane" "(-609 364 712) (-609 590 417.919) (-609 590 714)"
+			vertices_plus
+			{
+				"v" "-609 364 712"
+				"v" "-609 590 417.919"
+				"v" "-609 590 714"
+				"v" "-609 364 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53726"
+			"plane" "(-393 364 712) (-393 364 714) (-393 590 714)"
+			vertices_plus
+			{
+				"v" "-393 364 712"
+				"v" "-393 364 714"
+				"v" "-393 590 714"
+				"v" "-393 590 417.916"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 -44] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53725"
+			"plane" "(-609 364 712) (-609 364 714) (-393 364 714)"
+			vertices_plus
+			{
+				"v" "-609 364 712"
+				"v" "-609 364 714"
+				"v" "-393 364 714"
+				"v" "-393 364 712"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 1928] 0.25"
+			"vaxis" "[0 0 -1 60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53724"
+			"plane" "(-609 364 712) (-393 364 712) (-393 590 417.914)"
+			vertices_plus
+			{
+				"v" "-609 364 712"
+				"v" "-393 364 712"
+				"v" "-393 590 417.914"
+				"v" "-609 590 417.914"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 84.1305] 1.15"
+			"vaxis" "[0 0 -1 261.637] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397600"
+		side
+		{
+			"id" "53735"
+			"plane" "(-153 364 714) (-369 364 714) (-369 590 714)"
+			vertices_plus
+			{
+				"v" "-153 364 714"
+				"v" "-369 364 714"
+				"v" "-369 590 714"
+				"v" "-153 590 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 36] 0.15"
+			"vaxis" "[1 0 0 0.00333405] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53734"
+			"plane" "(-153 590 417.917) (-153 590 714) (-369 590 714)"
+			vertices_plus
+			{
+				"v" "-153 590 417.917"
+				"v" "-153 590 714"
+				"v" "-369 590 714"
+				"v" "-369 590 417.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53733"
+			"plane" "(-369 364 712) (-369 590 417.919) (-369 590 714)"
+			vertices_plus
+			{
+				"v" "-369 364 712"
+				"v" "-369 590 417.919"
+				"v" "-369 590 714"
+				"v" "-369 364 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53732"
+			"plane" "(-153 364 712) (-153 364 714) (-153 590 714)"
+			vertices_plus
+			{
+				"v" "-153 364 712"
+				"v" "-153 364 714"
+				"v" "-153 590 714"
+				"v" "-153 590 417.916"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 -44] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53731"
+			"plane" "(-369 364 712) (-369 364 714) (-153 364 714)"
+			vertices_plus
+			{
+				"v" "-369 364 712"
+				"v" "-369 364 714"
+				"v" "-153 364 714"
+				"v" "-153 364 712"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 968] 0.25"
+			"vaxis" "[0 0 -1 60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53730"
+			"plane" "(-369 364 712) (-153 364 712) (-153 590 417.914)"
+			vertices_plus
+			{
+				"v" "-369 364 712"
+				"v" "-153 364 712"
+				"v" "-153 590 417.914"
+				"v" "-369 590 417.914"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 131.435] 1.15"
+			"vaxis" "[0 0 -1 261.637] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397612"
+		side
+		{
+			"id" "53741"
+			"plane" "(-873 364 714) (-1089 364 714) (-1089 590 714)"
+			vertices_plus
+			{
+				"v" "-873 364 714"
+				"v" "-1089 364 714"
+				"v" "-1089 590 714"
+				"v" "-873 590 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 36] 0.15"
+			"vaxis" "[1 0 0 0.00333405] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53740"
+			"plane" "(-873 590 417.917) (-873 590 714) (-1089 590 714)"
+			vertices_plus
+			{
+				"v" "-873 590 417.917"
+				"v" "-873 590 714"
+				"v" "-1089 590 714"
+				"v" "-1089 590 417.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53739"
+			"plane" "(-1089 364 712) (-1089 590 417.919) (-1089 590 714)"
+			vertices_plus
+			{
+				"v" "-1089 364 712"
+				"v" "-1089 590 417.919"
+				"v" "-1089 590 714"
+				"v" "-1089 364 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53738"
+			"plane" "(-873 364 712) (-873 364 714) (-873 590 714)"
+			vertices_plus
+			{
+				"v" "-873 364 712"
+				"v" "-873 364 714"
+				"v" "-873 590 714"
+				"v" "-873 590 417.916"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 -44] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53737"
+			"plane" "(-1089 364 712) (-1089 364 714) (-873 364 714)"
+			vertices_plus
+			{
+				"v" "-1089 364 712"
+				"v" "-1089 364 714"
+				"v" "-873 364 714"
+				"v" "-873 364 712"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 1800] 0.25"
+			"vaxis" "[0 0 -1 60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53736"
+			"plane" "(-1089 364 712) (-873 364 712) (-873 590 417.914)"
+			vertices_plus
+			{
+				"v" "-1089 364 712"
+				"v" "-873 364 712"
+				"v" "-873 590 417.914"
+				"v" "-1089 590 417.914"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 245.522] 1.15"
+			"vaxis" "[0 0 -1 261.636] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "397607"
+		side
+		{
+			"id" "53747"
+			"plane" "(-633 364 714) (-849 364 714) (-849 590 714)"
+			vertices_plus
+			{
+				"v" "-633 364 714"
+				"v" "-849 364 714"
+				"v" "-849 590 714"
+				"v" "-633 590 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 36] 0.15"
+			"vaxis" "[1 0 0 0] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53746"
+			"plane" "(-633 590 417.917) (-633 590 714) (-849 590 714)"
+			vertices_plus
+			{
+				"v" "-633 590 417.917"
+				"v" "-633 590 714"
+				"v" "-849 590 714"
+				"v" "-849 590 417.917"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53745"
+			"plane" "(-849 364 712) (-849 590 417.919) (-849 590 714)"
+			vertices_plus
+			{
+				"v" "-849 364 712"
+				"v" "-849 590 417.919"
+				"v" "-849 590 714"
+				"v" "-849 364 714"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 20] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53744"
+			"plane" "(-633 364 712) (-633 364 714) (-633 590 714)"
+			vertices_plus
+			{
+				"v" "-633 364 712"
+				"v" "-633 364 714"
+				"v" "-633 590 714"
+				"v" "-633 590 417.916"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[0 -1 0 28] 0.25"
+			"vaxis" "[0 0 -1 -44] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53743"
+			"plane" "(-849 364 712) (-849 364 714) (-633 364 714)"
+			vertices_plus
+			{
+				"v" "-849 364 712"
+				"v" "-849 364 714"
+				"v" "-633 364 714"
+				"v" "-633 364 712"
+			}
+			"material" "BAZAAR/STONE_PLANKS"
+			"uaxis" "[1 0 0 840] 0.25"
+			"vaxis" "[0 0 -1 60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "53742"
+			"plane" "(-849 364 712) (-633 364 712) (-633 590 417.914)"
+			vertices_plus
+			{
+				"v" "-849 364 712"
+				"v" "-633 364 712"
+				"v" "-633 590 417.914"
+				"v" "-849 590 417.914"
+			}
+			"material" "BAZAAR/FACADE_WINDOWS"
+			"uaxis" "[1 0 0 36.8261] 1.15"
+			"vaxis" "[0 0 -1 261.637] 0.55"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 180 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 16000]"
 	}
 }
 entity
@@ -240213,8 +240108,4 @@ cordons
 			"maxs" "(74 2790 676)"
 		}
 	}
-}
-quickhide
-{
-	"count" "35"
 }

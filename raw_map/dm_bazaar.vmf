@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "1513"
+	"mapversion" "1514"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "1513"
+	"mapversion" "1514"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -108779,7 +108779,7 @@ entity
 	"classname" "info_overlay"
 	"angles" "0 180 0"
 	"BasisNormal" "-1 8.74228e-08 0"
-	"BasisOrigin" "-714 1003.06 161.678"
+	"BasisOrigin" "-624 1003.06 158.678"
 	"BasisU" "8.74228e-08 1 0"
 	"BasisV" "0 0 1"
 	"EndU" "1"
@@ -108794,7 +108794,7 @@ entity
 	"uv1" "133 89.5 0"
 	"uv2" "-133 89.5 0"
 	"uv3" "-133 -89.5 0"
-	"origin" "-714 1003.06 161.678"
+	"origin" "-624 1003.06 158.678"
 	editor
 	{
 		"color" "80 150 225"
@@ -108809,7 +108809,7 @@ entity
 	"classname" "info_overlay"
 	"angles" "0 180 0"
 	"BasisNormal" "-1 8.74228e-08 0"
-	"BasisOrigin" "-714 1018.06 161.678"
+	"BasisOrigin" "-624 1018.06 158.678"
 	"BasisU" "8.74228e-08 1 0"
 	"BasisV" "0 0 1"
 	"EndU" "1"
@@ -108824,7 +108824,7 @@ entity
 	"uv1" "133 89.5 0"
 	"uv2" "-133 89.5 0"
 	"uv3" "-133 -89.5 0"
-	"origin" "-714 1018.06 161.678"
+	"origin" "-624 1018.06 158.678"
 	editor
 	{
 		"color" "80 150 225"

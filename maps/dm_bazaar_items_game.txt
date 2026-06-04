@@ -36,13 +36,15 @@
 				"TimeIdle"		"0.6"
 				"TimeIdleEmpty"		"0"
 				
-				"TimeReload"		"2" // Reload Time
+				"TimeReload"		"0.5" // Reload Time
 				
 				"DisableSecondaryAttack"	"0" // Allows self-det of the dynamite 
 				"CanSoftZoom" "0" // Disable Soft Zooming with Merc
 				
 				"PickupMultiplier"	"1.7" // Multiples the Ammo Pickup Ratio from Ammo Boxes
 				"IgnoreAmmoRatios"	"1" // Disable use of Ammo Ratios for Spawners and Dropped Weapons
+				"MaxAmmo" "24"
+				"clip_size" "3"
 				
 				// Projectile Related
 				"ProjectileType"	"projectile_pipe_remote"
@@ -51,7 +53,7 @@
 				"ProjectileModel"	"models/weapons/w_models/w_stickybomb.mdl"
 				"ExplodeOnImpact"	"1"
 				"AlwaysEnableTouch" "1"
-				"FuseTime"		"-2"
+				"FuseTime"		"0.1"
 				
 				// Muzzleflash
 				"MuzzleFlashParticleEffect" "muzzle_grenadelauncher"

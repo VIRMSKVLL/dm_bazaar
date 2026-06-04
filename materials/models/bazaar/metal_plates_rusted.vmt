@@ -1,4 +1,5 @@
 "VertexLitGeneric"
 {
 	"$basetexture" "models/bazaar/metal_plates_rusted"
+	"$bumpmap" "models/bazaar/metal_plates_rusted_normal"
 }

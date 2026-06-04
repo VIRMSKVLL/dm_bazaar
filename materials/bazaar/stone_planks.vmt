@@ -1,4 +1,5 @@
 "LightmappedGeneric"
 {
 	"$basetexture" "bazaar/stone_planks"
+	"$bumpmap" "bazaar/stone_planks_normal"
 }

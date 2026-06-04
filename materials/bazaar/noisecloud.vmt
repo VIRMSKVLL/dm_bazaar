@@ -1,6 +1,7 @@
 "vertexlitgeneric"
 {
 	"$basetexture" "bazaar/noisecloud"
+	"$bumpmap" "bazaar/noisecloud_normal"
 	"$enableshadows" 0
 	"$nofog" 0
 	"fullbright" 1

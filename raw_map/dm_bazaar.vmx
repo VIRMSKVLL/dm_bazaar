@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "1804"
+	"mapversion" "1806"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -84,7 +84,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "1804"
+	"mapversion" "1806"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -319817,6 +319817,24 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 1000]"
+	}
+}
+entity
+{
+	"id" "917103"
+	"classname" "info_observer_point"
+	"angles" "24.7956 204.339 -5.58314"
+	"defaultwelcome" "1"
+	"fov" "0"
+	"StartDisabled" "0"
+	"targetname" "observer_overlook"
+	"origin" "1835.44 60.4894 912.464"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[2628.32 7284.03]"
 	}
 }
 cameras

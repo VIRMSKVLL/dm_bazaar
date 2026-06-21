@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "1781"
+	"mapversion" "1782"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -84,7 +84,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "1781"
+	"mapversion" "1782"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -51898,16 +51898,16 @@ world
 		side
 		{
 			"id" "50289"
-			"plane" "(-866 236 21) (-381 236 21) (-381 -63 21)"
+			"plane" "(-866 99 44) (-381 99 44) (-381 -200 44)"
 			vertices_plus
 			{
-				"v" "-866 236 21"
-				"v" "-381 236 21"
-				"v" "-381 -63 21"
-				"v" "-866 -63 21"
+				"v" "-866 99 44"
+				"v" "-381 99 44"
+				"v" "-381 -200 44"
+				"v" "-866 -200 44"
 			}
 			"material" "TOOLS/TOOLSNODRAW"
-			"uaxis" "[0 1 0 -13.3333] 0.15"
+			"uaxis" "[0 1 0 4] 0.15"
 			"vaxis" "[1 0 0 13.3333] 0.15"
 			"rotation" "0"
 			"lightmapscale" "16"
@@ -51916,16 +51916,16 @@ world
 		side
 		{
 			"id" "50288"
-			"plane" "(-381 236 -195) (-866 236 -195) (-866 -63 -195)"
+			"plane" "(-381 99 -172) (-866 99 -172) (-866 -200 -172)"
 			vertices_plus
 			{
-				"v" "-381 236 -195"
-				"v" "-866 236 -195"
-				"v" "-866 -63 -195"
-				"v" "-381 -63 -195"
+				"v" "-381 99 -172"
+				"v" "-866 99 -172"
+				"v" "-866 -200 -172"
+				"v" "-381 -200 -172"
 			}
 			"material" "TOOLS/TOOLSNODRAW"
-			"uaxis" "[0 1 0 -40] 0.25"
+			"uaxis" "[0 1 0 60] 0.25"
 			"vaxis" "[1 0 0 -44] 0.25"
 			"rotation" "0"
 			"lightmapscale" "16"
@@ -51934,17 +51934,17 @@ world
 		side
 		{
 			"id" "50287"
-			"plane" "(-381 -63 21) (-381 -63 -195) (-866 -63 -195)"
+			"plane" "(-381 -200 44) (-381 -200 -172) (-866 -200 -172)"
 			vertices_plus
 			{
-				"v" "-381 -63 21"
-				"v" "-381 -63 -195"
-				"v" "-866 -63 -195"
-				"v" "-866 -63 21"
+				"v" "-381 -200 44"
+				"v" "-381 -200 -172"
+				"v" "-866 -200 -172"
+				"v" "-866 -200 44"
 			}
 			"material" "TOOLS/TOOLSNODRAW"
 			"uaxis" "[-1 0 0 -20] 0.25"
-			"vaxis" "[0 0 -1 -44] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
 			"rotation" "0"
 			"lightmapscale" "16"
 			"smoothing_groups" "0"
@@ -51952,17 +51952,17 @@ world
 		side
 		{
 			"id" "50286"
-			"plane" "(-381 236 -195) (-381 236 21) (-866 236 21)"
+			"plane" "(-381 99 -172) (-381 99 44) (-866 99 44)"
 			vertices_plus
 			{
-				"v" "-381 236 -195"
-				"v" "-381 236 21"
-				"v" "-866 236 21"
-				"v" "-866 236 -195"
+				"v" "-381 99 -172"
+				"v" "-381 99 44"
+				"v" "-866 99 44"
+				"v" "-866 99 -172"
 			}
 			"material" "BAZAAR/STONE_WALLSLABS_ALT"
 			"uaxis" "[-1 0 0 -600] 0.25"
-			"vaxis" "[0 0 -1 84] 0.25"
+			"vaxis" "[0 0 -1 176] 0.25"
 			"rotation" "0"
 			"lightmapscale" "16"
 			"smoothing_groups" "0"
@@ -51970,17 +51970,17 @@ world
 		side
 		{
 			"id" "50285"
-			"plane" "(-866 -63 21) (-866 -63 -195) (-866 236 -195)"
+			"plane" "(-866 -200 44) (-866 -200 -172) (-866 99 -172)"
 			vertices_plus
 			{
-				"v" "-866 -63 21"
-				"v" "-866 -63 -195"
-				"v" "-866 236 -195"
-				"v" "-866 236 21"
+				"v" "-866 -200 44"
+				"v" "-866 -200 -172"
+				"v" "-866 99 -172"
+				"v" "-866 99 44"
 			}
 			"material" "TOOLS/TOOLSNODRAW"
-			"uaxis" "[0 1 0 -40] 0.25"
-			"vaxis" "[0 0 -1 -44] 0.25"
+			"uaxis" "[0 1 0 60] 0.25"
+			"vaxis" "[0 0 -1 48] 0.25"
 			"rotation" "0"
 			"lightmapscale" "16"
 			"smoothing_groups" "0"
@@ -51988,17 +51988,17 @@ world
 		side
 		{
 			"id" "50284"
-			"plane" "(-381 -63 -195) (-381 -63 21) (-381 236 21)"
+			"plane" "(-381 -200 -172) (-381 -200 44) (-381 99 44)"
 			vertices_plus
 			{
-				"v" "-381 -63 -195"
-				"v" "-381 -63 21"
-				"v" "-381 236 21"
-				"v" "-381 236 -195"
+				"v" "-381 -200 -172"
+				"v" "-381 -200 44"
+				"v" "-381 99 44"
+				"v" "-381 99 -172"
 			}
 			"material" "BAZAAR/STONE_WALLSLABS_ALT"
-			"uaxis" "[0 1 0 -552] 0.25"
-			"vaxis" "[0 0 -1 84] 0.25"
+			"uaxis" "[0 1 0 -4] 0.25"
+			"vaxis" "[0 0 -1 176] 0.25"
 			"rotation" "0"
 			"lightmapscale" "16"
 			"smoothing_groups" "0"

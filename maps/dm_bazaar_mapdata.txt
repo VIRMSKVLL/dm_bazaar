@@ -22,5 +22,40 @@
 			"weaponname"	"BAZ_WEAPON_JUMPER"
 			"Model"		""
 		}
+		"5"
+		{
+			"weaponname"	"TF_WEAPON_ROCKETLAUNCHER_DM"
+			"Model"		""
+		}
+		"6"
+		{
+			"weaponname"	"TF_WEAPON_FLAMETHROWER"
+			"Model"		""
+		}
+		"7"
+		{
+			"weaponname"	"TF_WEAPON_REVOLVER_MERCENARY"
+			"Model"		""
+		}
+		"8"
+		{
+			"weaponname"	"TF_WEAPON_PIPEBOMBLAUNCHER"
+			"Model"		""
+		}
+		"9"
+		{
+			"weaponname"	"TF_WEAPON_LIGHTNING_GUN"
+			"Model"		""
+		}
+		"10"
+		{
+			"weaponname"	"TF_WEAPON_SUPERSHOTGUN"
+			"Model"		""
+		}
+		"11"
+		{
+			"weaponname"	"TF_WEAPON_PISTOL_AKIMBO"
+			"Model"		""
+		}
 	}
 }

@@ -1,4 +1,6 @@
 "LightmappedGeneric"
 {
 	"$basetexture" "bazaar/facade_windows"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "bazaar/facade_windows_envmask"
 }

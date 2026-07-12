@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "2142"
+	"mapversion" "2143"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -84,7 +84,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "2142"
+	"mapversion" "2143"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -470754,7 +470754,7 @@ entity
 	"model" "models/props_industrial/pipe_large_vent_slats.mdl"
 	"skin" "1"
 	"solid" "0"
-	"origin" "2508.76 -1896.92 -551.075"
+	"origin" "2509.76 -1896.92 -551.075"
 	editor
 	{
 		"color" "255 255 0"
@@ -470914,7 +470914,7 @@ entity
 	"classname" "info_target"
 	"angles" "0 0 0"
 	"targetname" "overhang_detour_target_3"
-	"origin" "2024 -1585.88 1721"
+	"origin" "2011 -1870.88 1721"
 	editor
 	{
 		"color" "220 30 220"

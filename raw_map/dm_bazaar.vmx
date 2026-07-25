@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "2192"
+	"mapversion" "2193"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -84,7 +84,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "2192"
+	"mapversion" "2193"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -478830,6 +478830,158 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 5000]"
+	}
+}
+entity
+{
+	"id" "1386195"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightingorigin" "lighting_that_ladder_i_missed"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/props_bazaar/metal_ladder.mdl"
+	"skin" "0"
+	"solid" "6"
+	"origin" "490 -1134.1 1395"
+	editor
+	{
+		"color" "177 114 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[500 4000]"
+	}
+}
+entity
+{
+	"id" "1386199"
+	"classname" "func_detail"
+	solid
+	{
+		"id" "1386200"
+		side
+		{
+			"id" "136452"
+			"plane" "(492 -1160.14 1401) (492 -1107.14 1401) (508 -1107.14 1401)"
+			vertices_plus
+			{
+				"v" "492 -1160.14 1401"
+				"v" "492 -1107.14 1401"
+				"v" "508 -1107.14 1401"
+				"v" "508 -1160.14 1401"
+			}
+			"material" "TOOLS/TOOLSINVISIBLELADDER"
+			"uaxis" "[0 1 0 52.4141] 0.25"
+			"vaxis" "[1 0 0 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "136451"
+			"plane" "(508 -1160.14 1160.04) (508 -1107.14 1160.04) (492 -1107.14 1160.04)"
+			vertices_plus
+			{
+				"v" "508 -1160.14 1160.04"
+				"v" "508 -1107.14 1160.04"
+				"v" "492 -1107.14 1160.04"
+				"v" "492 -1160.14 1160.04"
+			}
+			"material" "TOOLS/TOOLSINVISIBLELADDER"
+			"uaxis" "[0 1 0 52.4141] 0.25"
+			"vaxis" "[1 0 0 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "136450"
+			"plane" "(492 -1160.14 1401) (508 -1160.14 1401) (508 -1160.14 1160.04)"
+			vertices_plus
+			{
+				"v" "492 -1160.14 1401"
+				"v" "508 -1160.14 1401"
+				"v" "508 -1160.14 1160.04"
+				"v" "492 -1160.14 1160.04"
+			}
+			"material" "TOOLS/TOOLSINVISIBLELADDER"
+			"uaxis" "[-1 0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "136449"
+			"plane" "(492 -1107.14 1160.04) (508 -1107.14 1160.04) (508 -1107.14 1401)"
+			vertices_plus
+			{
+				"v" "492 -1107.14 1160.04"
+				"v" "508 -1107.14 1160.04"
+				"v" "508 -1107.14 1401"
+				"v" "492 -1107.14 1401"
+			}
+			"material" "TOOLS/TOOLSINVISIBLELADDER"
+			"uaxis" "[-1 0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "136448"
+			"plane" "(492 -1107.14 1401) (492 -1160.14 1401) (492 -1160.14 1160.04)"
+			vertices_plus
+			{
+				"v" "492 -1107.14 1401"
+				"v" "492 -1160.14 1401"
+				"v" "492 -1160.14 1160.04"
+				"v" "492 -1107.14 1160.04"
+			}
+			"material" "TOOLS/TOOLSINVISIBLELADDER"
+			"uaxis" "[0 1 0 52.4141] 0.25"
+			"vaxis" "[0 0 -1 -60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "136447"
+			"plane" "(508 -1107.14 1160.04) (508 -1160.14 1160.04) (508 -1160.14 1401)"
+			vertices_plus
+			{
+				"v" "508 -1107.14 1160.04"
+				"v" "508 -1160.14 1160.04"
+				"v" "508 -1160.14 1401"
+				"v" "508 -1107.14 1401"
+			}
+			"material" "TOOLS/TOOLSINVISIBLELADDER"
+			"uaxis" "[0 1 0 52.4141] 0.25"
+			"vaxis" "[0 0 -1 -60] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 180 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "0 180 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3000]"
 	}
 }
 cameras

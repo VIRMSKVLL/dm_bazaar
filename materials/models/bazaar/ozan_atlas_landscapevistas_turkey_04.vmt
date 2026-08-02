@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/bazaar/ozan_atlas_landscapevistas_turkey_04"
+	"$translucent" 1
+	"$alphatest" 1
+	"$alphatestreference" 0.5
+	"$allowalphatocoverage"	1
+}

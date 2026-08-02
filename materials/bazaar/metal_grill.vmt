@@ -1,7 +1,6 @@
 "LightmappedGeneric"
 {
 	"$basetexture" "bazaar/metal_grill"
-	"$translucent" 1
 	"$alphatest" 1
 	"$alphatestreference" 0.5
 	"$allowalphatocoverage"	1

@@ -8,9 +8,8 @@ Ripped, modified & ported from Straftat by VIRMSKVLL.
 
 
 Bazaar Complex is a set of 12 maps all on one super-model from the game Straftat.
-In the original context these levels are individual and gated off from eachother
-despite being made on the same map model. DM_Bazaar is a fusion of these map-sections
-into one mega-arena.
+In the original context these levels are individual and gated off from eachother.
+DM_Bazaar is a fusion of these map-sections into one mega-arena.
 
 I've done the best i can to transformatively port this mega-structure to be as OF friendly as possible
 without sacrificing majour layout pieces. (mostly just crouch slide areas tweaked for compensation)

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "bazaar/facade_highrise"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "bazaar/facade_highrise_envmask"
+}

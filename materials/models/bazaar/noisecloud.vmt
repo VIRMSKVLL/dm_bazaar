@@ -1,15 +1,27 @@
 "VertexLitGeneric"
 {
 	"$basetexture" "bazaar/noisecloud"
-	"$enableshadows" 0
-	"$nofog" 0
-	"$nodecal" 1
+	"$basetexturetransform" "center .5 .5 scale 1 1 rotate 0 translate 0 0"
+	"$color" "[1 1 1]"
+
+	//"$detail" "bazaar/noisecloud"
+	//"$detailblendmode" 2
+	//"$detailblendfactor" 0.4
+
+
 	"$translucent" 1
-	"$vertexcolor" 1
-    "$vertexalpha" 1
-	"proxies"
+	//"$alphatest" 1
+	//"$alphatestreference" 0.75
+	//"$allowalphatocoverage" 1
+
+	"$ambientonly" 1
+	"$halflambert" 1
+	"$enableshadows" 0
+	"$nodecal" 1
+
+	"Proxies"
 	{
-		"texturescroll"
+		"TextureScroll"
 		{
 			"texturescrollvar" "$basetexturetransform"
 			"texturescrollrate" "0.02"

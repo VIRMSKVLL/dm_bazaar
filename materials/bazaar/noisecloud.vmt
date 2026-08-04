@@ -1,15 +1,18 @@
-"vertexlitgeneric"
+"UnlitGeneric"
 {
 	"$basetexture" "bazaar/noisecloud"
-	"$bumpmap" "bazaar/noisecloud_normal"
-	"$enableshadows" 0
-	"$nofog" 0
-	"fullbright" 1
+	"$color" "[1 1 1]"
+
+	//"$alphatest" "1"
+	//"$alphatestreference" 0.3
+	//"$allowalphatocoverage" 1
+	//"$translucent" 1
 	"$nodecal" 1
-	"$translucent" 1
-	"proxies"
+	"$nofog" 0
+
+	"Proxies"
 	{
-		"texturescroll"
+		"TextureScroll"
 		{
 			"texturescrollvar" "$basetexturetransform"
 			"texturescrollrate" "0.02"

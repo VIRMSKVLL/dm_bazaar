@@ -9,7 +9,7 @@
 	//"$detailblendfactor" 0.4
 
 
-	"$translucent" 1
+	//"$translucent" 1
 	//"$alphatest" 1
 	//"$alphatestreference" 0.75
 	//"$allowalphatocoverage" 1

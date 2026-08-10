@@ -3,10 +3,10 @@
 	"$basetexture" "bazaar/noisecloud"
 	"$color" "[1 1 1]"
 
-	//"$alphatest" "1"
-	//"$alphatestreference" 0.3
-	//"$allowalphatocoverage" 1
-	//"$translucent" 1
+	"$alphatest" 1
+	"$alphatestreference" 0.3
+	"$allowalphatocoverage" 1
+	"$translucent" 1
 	"$nodecal" 1
 	"$nofog" 0
 

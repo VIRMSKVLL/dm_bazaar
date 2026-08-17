@@ -1,16 +1,12 @@
 "UnlitGeneric"
 {
-	"$basetexture" "bazaar/noisecloud_new"
-	"$color" "[0.5 0.5 0.5]"
+	"$basetexture" "bazaar/facade_clouds_opaque"
+	"$color" "[0.3 0.28 0.25]"
 	"$nodecal" 1
-	"$nofog" 0
+
 
 	"$translucent" 1
 	"$alphatest" 1
-	"$allowalphatocoverage" 1
-
-	"$alphatestreference" 0.3
-
 
 	"Proxies"
 	{

@@ -1,0 +1,22 @@
+"UnlitGeneric"
+{
+	"$basetexture" "bazaar/facade_clouds"
+	"$color" "[0.3 0.28 0.25]"
+	"$nodecal" 1
+
+	"$translucent" 0
+	"$alphatest" 1
+	"$allowalphatocoverage" 1
+	"$alphatestreference" 0.8
+
+
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" "0.02"
+			"texturescrollangle" "45.00"
+		}
+	}
+}

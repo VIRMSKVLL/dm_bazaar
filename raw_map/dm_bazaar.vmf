@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "2346"
+	"mapversion" "2348"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -32,7 +32,7 @@ viewsettings
 	"bSnapToGrid" "1"
 	"bShowGrid" "1"
 	"bShowLogicalGrid" "0"
-	"nGridSpacing" "16"
+	"nGridSpacing" "2"
 }
 palette_plus
 {
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "2346"
+	"mapversion" "2348"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -488502,6 +488502,199 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 8500]"
+	}
+}
+entity
+{
+	"id" "1503957"
+	"classname" "point_spotlight"
+	"angles" "45 90 -180"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 217"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "-260 2750 262"
+	editor
+	{
+		"color" "207 140 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1503972"
+	"classname" "point_spotlight"
+	"angles" "45 90 180"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 217"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "172 2750 262"
+	editor
+	{
+		"color" "207 140 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1503980"
+	"classname" "point_spotlight"
+	"angles" "45 0 -180"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 217"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "-114.597 2379.33 210.246"
+	editor
+	{
+		"color" "207 140 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1504017"
+	"classname" "point_spotlight"
+	"angles" "90 0 0"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 215"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "167.172 2377.7 224.255"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1504105"
+	"classname" "light_spot"
+	"_cone" "45"
+	"_constant_attn" "0"
+	"_distance" "500"
+	"_exponent" "1"
+	"_hardfalloff" "0"
+	"_inner_cone" "30"
+	"_light" "255 150 255 60"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_linear_attn" "0"
+	"_quadratic_attn" "1"
+	"angles" "-78 90 0"
+	"defaultstyle" "0"
+	"pitch" "-78"
+	"spawnflags" "0"
+	"style" "0"
+	"origin" "-1203.62 1601.67 289.828"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -2768]"
+	}
+}
+entity
+{
+	"id" "1504112"
+	"classname" "prop_static"
+	"_distance" "42"
+	"_hardfalloff" "0"
+	"_light" "240 140 56 5"
+	"_linear_attn" "0"
+	"angles" "0 180 0"
+	"disableselfshadowing" "0"
+	"disableshadows" "0"
+	"disablevertexlighting" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"generatelightmaps" "0"
+	"ignorenormals" "0"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"maxdxlevel" "0"
+	"mindxlevel" "0"
+	"model" "models/props_bazaar/small_light.mdl"
+	"screenspacefade" "0"
+	"skin" "0"
+	"solid" "6"
+	"origin" "-1203.61 1603.78 304.073"
+	editor
+	{
+		"color" "255 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1504116"
+	"classname" "point_spotlight"
+	"angles" "90 0 0"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 215"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "-1205.45 1602.82 304.082"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1504119"
+	"classname" "light"
+	"_constant_attn" "0"
+	"_distance" "42"
+	"_fifty_percent_distance" "50"
+	"_hardfalloff" "0"
+	"_light" "240 140 255 8"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_linear_attn" "0"
+	"_quadratic_attn" "1"
+	"_zero_percent_distance" "65"
+	"defaultstyle" "0"
+	"spawnflags" "0"
+	"style" "0"
+	"origin" "-1203.66 1602.12 285.828"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -2768]"
 	}
 }
 cameras

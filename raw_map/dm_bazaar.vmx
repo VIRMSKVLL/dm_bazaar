@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "2345"
+	"mapversion" "2347"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -32,7 +32,7 @@ viewsettings
 	"bSnapToGrid" "1"
 	"bShowGrid" "1"
 	"bShowLogicalGrid" "0"
-	"nGridSpacing" "1"
+	"nGridSpacing" "2"
 }
 palette_plus
 {
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "2345"
+	"mapversion" "2347"
 	"classname" "worldspawn"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
@@ -245367,7 +245367,7 @@ entity
 	"StartDisabled" "0"
 	"targetname" "weapon_spawner_dynamite_1"
 	"texframeindex" "0"
-	"origin" "1688.55 -409.423 68.032"
+	"origin" "1688.48 -439.448 68.032"
 	editor
 	{
 		"color" "158 127 0"
@@ -245394,7 +245394,7 @@ entity
 	"defaultstyle" "0"
 	"spawnflags" "0"
 	"style" "5"
-	"origin" "1688.55 -409.473 92.032"
+	"origin" "1688.48 -439.498 92.032"
 	editor
 	{
 		"color" "158 127 0"
@@ -245439,7 +245439,7 @@ entity
 		"OnPlayerTouch" "weapon_spawner_dynamite_1,skin,1,5,-1"
 		"OnPlayerTouch" "weapon_spawner_dynamite_1,skin,0,0,-1"
 	}
-	"origin" "1688.55 -409.423 116.032"
+	"origin" "1688.48 -439.448 116.032"
 	editor
 	{
 		"color" "158 127 0"
@@ -488502,6 +488502,90 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 8500]"
+	}
+}
+entity
+{
+	"id" "1503957"
+	"classname" "point_spotlight"
+	"angles" "45 90 -180"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 217"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "-260 2750 262"
+	editor
+	{
+		"color" "207 140 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1503972"
+	"classname" "point_spotlight"
+	"angles" "45 90 180"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 217"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "172 2750 262"
+	editor
+	{
+		"color" "207 140 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1503980"
+	"classname" "point_spotlight"
+	"angles" "45 0 -180"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 217"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "-114.597 2379.33 210.246"
+	editor
+	{
+		"color" "207 140 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
+	}
+}
+entity
+{
+	"id" "1504017"
+	"classname" "point_spotlight"
+	"angles" "90 0 0"
+	"HDRColorScale" "1.0"
+	"IgnoreSolid" "0"
+	"renderamt" "255"
+	"rendercolor" "255 243 215"
+	"spawnflags" "3"
+	"spotlightlength" "128"
+	"spotlightwidth" "100"
+	"origin" "167.172 2377.7 224.255"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -9268]"
 	}
 }
 cameras

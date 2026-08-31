@@ -2,7 +2,7 @@ $modelname "props_bazaar/complex_parts/charshi_bridge_pipe"
 
 $cdmaterials "models/bazaar"
 
-$surfaceprop "default"
+$surfaceprop "metal"
 
 $staticprop
 

@@ -2,7 +2,7 @@ $modelname "props_bazaar/complex_parts/charshi_stair_border_north"
 
 $cdmaterials "models/bazaar"
 
-$surfaceprop "default"
+$surfaceprop "concrete"
 
 $staticprop
 

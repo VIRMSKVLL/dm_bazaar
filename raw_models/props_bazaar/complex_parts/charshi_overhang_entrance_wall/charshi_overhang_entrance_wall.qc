@@ -2,7 +2,7 @@ $modelname "props_bazaar/complex_parts/charshi_overhang_entrance_wall"
 
 $cdmaterials "models/bazaar"
 
-$surfaceprop "default"
+$surfaceprop "concrete"
 
 $staticprop
 

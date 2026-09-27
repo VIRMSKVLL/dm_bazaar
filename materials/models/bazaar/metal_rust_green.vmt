@@ -1,4 +1,5 @@
 "VertexlitGeneric"
 {
 	"$basetexture" "models/bazaar/metal_rust_green"
+	"$surfaceprop" "metal"
 }

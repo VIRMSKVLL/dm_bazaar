@@ -1,4 +1,5 @@
 "VertexLitGeneric"
 {
 	"$basetexture" "models/bazaar/ozan_atlas_objects_01"
+	"$surfaceprop" "metal"
 }

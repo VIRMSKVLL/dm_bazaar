@@ -1,4 +1,5 @@
 "LightmappedGeneric"
 {
 	"$basetexture" "bazaar/metal_sewer_grill"
+	"$surfaceprop" "metalgrate"
 }

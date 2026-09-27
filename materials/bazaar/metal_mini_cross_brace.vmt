@@ -1,5 +1,8 @@
 "LightmappedGeneric"
 {
 	"$basetexture" "bazaar/metal_cross_brace"
-	"$translucent" 1
+	"$alphatest" 1
+	"$alphatestreference" 0.5
+	"$allowalphatocoverage"	1
+	"$surfaceprop" "metalgrate"
 }

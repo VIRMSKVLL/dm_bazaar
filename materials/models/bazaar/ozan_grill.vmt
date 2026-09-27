@@ -2,4 +2,5 @@
 {
 	"$basetexture" "models/bazaar/ozan_grill"
 	"$translucent" 1
+	"$surfaceprop" "metalgrate"
 }

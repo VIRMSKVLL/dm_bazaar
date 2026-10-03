@@ -1,4 +1,10 @@
-- Last quarter blockout
+- Make hot air balloon actually go deeper down under the horizon line
+- Baz Chati
+- Sewer
+- Super weapon
+- Balcony roof
+- alley ceilings
+- last quarter blockout
 - Layout Props
 - Incidental Props (barrel, car, speakers, chair)
 - Lighting Pass

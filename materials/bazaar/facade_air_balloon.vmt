@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "bazaar/facade_air_balloon"
+	"$alphatest" 1
+	"$alphatestreference" 0.5
+	"$allowalphatocoverage"	1
+}

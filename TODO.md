@@ -13,10 +13,15 @@
 - Try one singular super weapon that rotates in the lower area which is locked until its needed to help with map overwhelm ??? 
     (or optionally go boring but fun for exploration in having a bunch of super weapons at different key points)
 - Pack Assets
-- Test
+- Pre-Test with someone like Fog or Mani to get a "disgust-o-meter" rating. Weed out anything obviously bad or annoying that I am blind to myself but even a randome dude would cringe at like it was the most obvious stab wound ever
+- REAL gump.live test
 
 
 
-- 3D brushwork fence
+
+
+- Steal fence model from Bazaar_01 since there's not many fences in dm_bazaar
+- Make prop collision using blockbullets
+- Carve Clouds
 - Update Fog
 - Make fall taller to match tall props

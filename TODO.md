@@ -1,4 +1,4 @@
-- Make hot air balloon actually go deeper down under the horizon line
+- Make hot air balloon actually go deeper down under the horizon line <--- I THINK THIS IS DONE 
 - Baz Chati
 - Sewer
 - Super weapon
@@ -22,6 +22,6 @@
 
 - Steal fence model from Bazaar_01 since there's not many fences in dm_bazaar
 - Make prop collision using blockbullets
-- Carve Clouds
-- Update Fog
-- Make fall taller to match tall props
+- CUBE MERGE Clouds
+- Convert clouds back to Func illusionary
+- Update Fog during art pass

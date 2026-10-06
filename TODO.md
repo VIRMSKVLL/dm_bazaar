@@ -1,4 +1,3 @@
-- Make hot air balloon actually go deeper down under the horizon line <--- I THINK THIS IS DONE 
 - Baz Chati
 - Sewer
 - Super weapon
@@ -6,7 +5,7 @@
 - alley ceilings
 - last quarter blockout
 - Layout Props
-- Incidental Props (barrel, car, speakers, chair)
+- Incidental Props (destructable barrel, car, speakers, chair)
 - Lighting Pass
 - Soundscapes Pass
 - Finish soundtrack import
@@ -17,13 +16,11 @@
 - REAL gump.live test
 
 
-
+- REMEMBER TO CLIP MAP EVERYWHERE INCLUDING ALL THE SHOPKEEP INDENTS SO THAT YOU CAN BHOP IN TIGHT SPACES WITHOUT FEAR 
 
 
 - Steal fence model from Bazaar_01 since there's not many fences in dm_bazaar
 - Make prop collision using blockbullets
-- CUBE MERGE Clouds
-- Convert clouds back to Func illusionary
 - Update Fog during art pass
 - Improve 3d skybox cubemaps
 
@@ -38,3 +35,10 @@
 
 
 - Maybe add ladder at canal bypass hallway hole in wall to death
+
+
+
+
+FROM THE WIKI:
+Tip:
+It's a good idea to use hints to separate expensive and cheap areas of the same leaf, if doing so will reduce the amount of time that the expensive areas are drawn for. 

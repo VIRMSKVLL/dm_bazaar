@@ -24,7 +24,7 @@
 - Update Fog during art pass
 - Improve 3d skybox cubemaps
 
-
+- remove death pit impact noise with a silent invisible floor that has soft impact properties
 
 
 - Add Graffiti Photography

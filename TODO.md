@@ -25,3 +25,16 @@
 - CUBE MERGE Clouds
 - Convert clouds back to Func illusionary
 - Update Fog during art pass
+- Improve 3d skybox cubemaps
+
+
+
+
+- Add Graffiti Photography
+- Add OF Logo somewhere
+- Reverse Fan
+- Convert shopfronts to flat brushes for reflections
+
+
+
+- Maybe add ladder at canal bypass hallway hole in wall to death

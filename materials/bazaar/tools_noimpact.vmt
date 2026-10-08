@@ -1,0 +1,9 @@
+"LightmappedGeneric"
+{
+    "$translucent" 1
+    "$basetexture" "Tools/toolsnodraw"
+    "%compileinvisible" 1
+    "%compilepassbullets" 1
+    "$surfaceprop" "wade"
+    "%keywords" "tools"
+}

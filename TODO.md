@@ -33,9 +33,11 @@
 - Convert shopfronts to flat brushes for reflections
 
 
-
+- Make distant skybox vents not always fire by having their own randomizer
 - Maybe add ladder at canal bypass hallway hole in wall to death
 
+
+- MAKE SURE EVERY LAYER IS A CIRCUIT EVEN IF ITS BOUNCEPAD JUGGLING
 
 
 

@@ -1,8 +1,6 @@
 - Baz Chati
 - Sewer
 - Super weapon
-- Balcony roof
-- alley ceilings
 - last quarter blockout
 - Layout Props
 - Incidental Props (destructable barrel, car, speakers, chair)
@@ -29,7 +27,6 @@
 
 - Add Graffiti Photography
 - Add OF Logo somewhere
-- Reverse Fan
 - Convert shopfronts to flat brushes for reflections
 
 
@@ -37,7 +34,7 @@
 - Maybe add ladder at canal bypass hallway hole in wall to death
 
 
-- MAKE SURE EVERY LAYER IS A CIRCUIT EVEN IF ITS BOUNCEPAD JUGGLING
+- MAKE SURE EVERY LAYER IS A BHOP-CIRCUIT EVEN IF ITS BOUNCEPAD JUGGLING
 
 
 

@@ -1,6 +1,6 @@
 "VertexLitGeneric"
 {
-	"$basetexture" "models/bazaar/ozan_grill"
+	"$basetexture" "bazaar/metal_grill"
 	"$translucent" 1
 	"$surfaceprop" "metalgrate"
 }

@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "3220"
+	"mapversion" "3221"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "3220"
+	"mapversion" "3221"
 	"classname" "worldspawn"
 	"_minlight" "0.0"
 	"detailmaterial" "detail/detailsprites"
@@ -630002,8 +630002,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[-84.4752 1334.72 269.351]"
-		"look" "[-84.9283 1333.97 268.848]"
+		"position" "[-1354.55 1475.63 2206.05]"
+		"look" "[-1354.3 1475.37 2205.1]"
 	}
 }
 cordons

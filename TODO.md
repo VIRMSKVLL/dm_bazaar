@@ -38,6 +38,8 @@
 
 
 
+- Consider trying out converyers on map
+
 FROM THE WIKI:
 Tip:
 It's a good idea to use hints to separate expensive and cheap areas of the same leaf, if doing so will reduce the amount of time that the expensive areas are drawn for. 

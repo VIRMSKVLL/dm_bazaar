@@ -1,7 +1,7 @@
 "UnlitGeneric"
 {
 	"$basetexture" "bazaar/facade_clouds"
-	"$color" "[0.3 0.28 0.25]"
+	"$color" "[0.25 0.28 0.25]"
 	"$nodecal" 1
 
 	"$translucent" 0
@@ -9,14 +9,30 @@
 	"$allowalphatocoverage" 1
 	"$alphatestreference" 0.8
 
+	// Do this because I made the texture too hd at first and I dont want to re-uv the skybox and map cloud transition and using texturescroll prevents me from changing the transform variable
+	"$scroll" "[0.0 0.0]"
+	"$scale" "[0.5 0.5]"
+
 
 	"Proxies"
 	{
-		"TextureScroll"
+		"LinearRamp"
 		{
-			"texturescrollvar" "$basetexturetransform"
-			"texturescrollrate" "0.02"
-			"texturescrollangle" "45.00"
+			"rate" "0.014"        // Horizontal scroll rate (adjust for speed/direction)
+			"initialValue" "0.0"
+			"resultVar" "$scroll[0]"
+		}
+		"LinearRamp"
+		{
+			"rate" "0.014"        // Vertical scroll rate for 45-degree angle
+			"initialValue" "0.0"
+			"resultVar" "$scroll[1]"
+		}
+		"TextureTransform"
+		{
+			"scaleVar" "$scale"
+			"translateVar" "$scroll"
+			"resultVar" "$basetexturetransform"
 		}
 	}
 }

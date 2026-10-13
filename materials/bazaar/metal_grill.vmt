@@ -5,4 +5,6 @@
 	"$alphatestreference" 0.5
 	"$allowalphatocoverage"	1
 	"$surfaceprop" "metalgrate"
+	"$basetexturetransform" "center 0 0 scale 0.25 0.25 rotate 0 translate 0 0"
+	"$bumptransform" "center 0 0 scale 0.25 0.25 rotate 0 translate 0 0"
 }

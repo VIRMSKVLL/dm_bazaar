@@ -99,7 +99,7 @@
 
 				// Sounds.
 				// Max of 16 per category (ie. max 16 "single_shot" sounds).
-				SoundData
+				"SoundData"
 				{
 					"melee_miss"		"Weapon_Knife.Miss"
 					"melee_hit"		"Weapon_Knife.HitFlesh"
@@ -161,6 +161,46 @@
 				}
 
 				}
+			}
+
+
+		"BAZ_WEAPON_REPULSOR"
+		{
+			"weapon_class"		"TF_WEAPON_FLAMETHROWER"
+
+			"WeaponData"
+			{
+				// Base Settings
+				"printname"		"Repulsar"
+				"WeaponType"		"melee"
+				"MeleeWeapon"		"1"
+
+				// Models
+				"viewmodel"		"models/weapons/v_models/v_flamethrower_pyro.mdl"
+				"playermodel"		"models/weapons/w_models/w_flamethrower.mdl"
+
+				// Slot / Bucket
+				"bucket"		"0"
+				"bucket_position"	"0"
+				"bucket_dm"		"0"
+				"bucket_dm_position"	"0"
+
+				// Stats
+				"Damage"			"0"
+				"MeleeRange"		"0"
+				"SmackDelay"		"0.0"
+				"TimeFireDelay"		"0.5"
+
+				// Airblast Capability
+				"AirblastOnSwing"	"1"		// Primary attack triggers an airblast
+			}
+
+			"SoundData"
+			{
+				"special1"		"weapons/repulsar_shot.ogg""
+				"double_shot"		"weapons/repulsar_shot.ogg""
+				"single_shot"	"weapons/repulsar_shot.ogg""
+				"burst"			"weapons/repulsar_shot.ogg""
 			}
 		}
 		

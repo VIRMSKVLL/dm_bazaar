@@ -18,6 +18,7 @@
 
 
 - Steal fence model from Bazaar_01 since there's not many fences in dm_bazaar
+- Make 3D garage and shopkeep decals using brushwork
 - Make prop collision using blockbullets
 - Update Fog during art pass
 - Improve 3d skybox cubemaps

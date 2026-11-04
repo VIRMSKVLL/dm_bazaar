@@ -14,13 +14,13 @@
 	{
 		"LinearRamp"
 		{
-			"rate" "0.014"        // Horizontal scroll rate (adjust for speed/direction)
+			"rate" "-0.014"        // Horizontal scroll rate (adjust for speed/direction)
 			"initialValue" "0.0"
 			"resultVar" "$scroll[0]"
 		}
 		"LinearRamp"
 		{
-			"rate" "0.014"        // Vertical scroll rate for 45-degree angle
+			"rate" "-0.014"        // Vertical scroll rate for 45-degree angle
 			"initialValue" "0.0"
 			"resultVar" "$scroll[1]"
 		}

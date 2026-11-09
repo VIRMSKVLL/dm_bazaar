@@ -2,4 +2,5 @@
 {
 	"$basetexture" "bazaar/stone_tiles"
 	"$bumpmap" "bazaar/stone_tiles_normal"
+	"$surfaceprop" "Tile"
 }

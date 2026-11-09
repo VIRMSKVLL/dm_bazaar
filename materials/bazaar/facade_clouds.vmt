@@ -18,7 +18,7 @@
 	{
 		"LinearRamp"
 		{
-			"rate" "-0.014"        // Horizontal scroll rate (adjust for speed/direction)
+			"rate" "-0.01"        // Horizontal scroll rate (adjust for speed/direction)
 			"initialValue" "0.0"
 			"resultVar" "$scroll[0]"
 		}

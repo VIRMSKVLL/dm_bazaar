@@ -2,5 +2,5 @@
 {
 	"$basetexture" "models/bazaar/metal_plates_rusted"
 	"$bumpmap" "models/bazaar/metal_plates_rusted_normal"
-	"$surfaceprop" "metal"
+	"$surfaceprop" "metalgrate"
 }

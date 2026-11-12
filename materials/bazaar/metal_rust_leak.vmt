@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "models/bazaar/metal_rust_leak"
+	"$surfaceprop" "metal"
+}

@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "bazaar/metal_angled_cover_single"
+	"$alphatest" 1
+	"$alphatestreference" 0.5
+	"$allowalphatocoverage"	1
+	"$surfaceprop" "metalgrate"
+}

@@ -4,9 +4,7 @@
 	"$surfaceprop" "metalgrate"
 	// Original shader: BaseTimesLightmap
 	"$basetexture" "Tools/toolsplayerclip"
-	"srgb?$basetexture" "Tools/toolsplayerclip-dx10"
 	"$translucent" "1"
 	"%compilenodraw" 1
-	"%compilepassbullets" 1
 	"%playerclip" 1
 }

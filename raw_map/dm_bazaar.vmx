@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "3799"
+	"mapversion" "3800"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "3799"
+	"mapversion" "3800"
 	"classname" "worldspawn"
 	"_minlight" "0.0"
 	"detailmaterial" "detail/detailsprites"
@@ -164098,8 +164098,8 @@ world
 				"v" "-4481 142 144"
 			}
 			"material" "BAZAAR/STONE_PLANKS"
-			"uaxis" "[0 -1 0 473] 1"
-			"vaxis" "[0 0 -1 -372.326] 1"
+			"uaxis" "[-0 -1 0 -508] 1"
+			"vaxis" "[0 0 -1 -339] 1"
 			"rotation" "0"
 			"lightmapscale" "16"
 			"smoothing_groups" "0"
@@ -873089,8 +873089,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[-4585.19 420.983 893.125]"
-		"look" "[-4584.46 420.229 893.326]"
+		"position" "[2953.63 -1631.97 -2323.97]"
+		"look" "[2952.78 -1632.11 -2324.61]"
 	}
 }
 cordons

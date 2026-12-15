@@ -12,7 +12,7 @@ $scale 1.000000
 
 $body "complex_market_easteregg_hug_1" "complex_market_easteregg_hug_1.SMD"
 
-$collisionmodel "bazaar_complex_metal.043_phys.SMD" {
+$collisionmodel "bazaar_complex_metal.095_phys.SMD" {
     $concave
     $automass
     $maxconvexpieces 10000

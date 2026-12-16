@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "3982"
+	"mapversion" "3983"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "3982"
+	"mapversion" "3983"
 	"classname" "worldspawn"
 	"_minlight" "0.0"
 	"detailmaterial" "detail/detailsprites"
@@ -323107,29 +323107,26 @@ entity
 		"logicalpos" "[0 -14268]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "161"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/concrete_3.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "161"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/concrete_3.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "255 255 0"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 5500]"
-		}
+		"color" "255 255 0"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 5500]"
 	}
 }
 entity
@@ -474404,140 +474401,125 @@ entity
 		"logicalpos" "[0 1500]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "177"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"disableselfshadowing" "1"
+	"disableshadows" "1"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/metal_3.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "177"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"disableselfshadowing" "1"
-		"disableshadows" "1"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/metal_3.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "175 152 0"
-			"groupid" "97544"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 7500]"
-		}
+		"color" "175 152 0"
+		"groupid" "97544"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7500]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "173"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"disableselfshadowing" "1"
+	"disableshadows" "1"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/metal_5.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "173"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"disableselfshadowing" "1"
-		"disableshadows" "1"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/metal_5.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "175 152 0"
-			"groupid" "97544"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 7000]"
-		}
+		"color" "175 152 0"
+		"groupid" "97544"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 7000]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "165"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"disableselfshadowing" "1"
+	"disableshadows" "1"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/metal_4.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "165"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"disableselfshadowing" "1"
-		"disableshadows" "1"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/metal_4.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "175 152 0"
-			"groupid" "97544"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 6000]"
-		}
+		"color" "175 152 0"
+		"groupid" "97544"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 6000]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "181"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/metal_2.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "181"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/metal_2.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "175 152 0"
-			"groupid" "97544"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 8000]"
-		}
+		"color" "175 152 0"
+		"groupid" "97544"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 8000]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "157"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/metal_1.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "157"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/metal_1.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "175 152 0"
-			"groupid" "97544"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 5000]"
-		}
+		"color" "175 152 0"
+		"groupid" "97544"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 5000]"
 	}
 }
 entity
@@ -545084,29 +545066,26 @@ entity
 		"logicalpos" "[0 7000]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "185"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/concrete_1.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "185"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/concrete_1.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "255 255 0"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 8500]"
-		}
+		"color" "255 255 0"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 8500]"
 	}
 }
 entity
@@ -737842,29 +737821,26 @@ entity
 		"logicalpos" "[0 6000]"
 	}
 }
-hidden
+entity
 {
-	entity
+	"id" "169"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/bazaar/concrete_2.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "3954 552 -1542"
+	editor
 	{
-		"id" "169"
-		"classname" "prop_static"
-		"angles" "0 0 0"
-		"fademindist" "-1"
-		"fadescale" "1"
-		"lightmapresolutionx" "32"
-		"lightmapresolutiony" "32"
-		"model" "models/bazaar/concrete_2.mdl"
-		"skin" "0"
-		"solid" "0"
-		"origin" "3954 552 -1542"
-		editor
-		{
-			"color" "255 255 0"
-			"visgroupid" "72"
-			"visgroupshown" "0"
-			"visgroupautoshown" "1"
-			"logicalpos" "[0 6500]"
-		}
+		"color" "255 255 0"
+		"visgroupid" "72"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 6500]"
 	}
 }
 entity
@@ -893157,8 +893133,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[-727.949 -401.08 1348.87]"
-		"look" "[-728.861 -400.559 1348.81]"
+		"position" "[612.327 206.215 -79.209]"
+		"look" "[611.706 205.367 -79.1723]"
 	}
 }
 cordons

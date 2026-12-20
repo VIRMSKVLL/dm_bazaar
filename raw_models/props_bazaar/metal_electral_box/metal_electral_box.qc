@@ -2,7 +2,7 @@ $modelname "props_bazaar/metal_electral_box"
 
 $cdmaterials "models/bazaar"
 
-$surfaceprop "metal"
+$surfaceprop "metal_box"
 
 $staticprop
 

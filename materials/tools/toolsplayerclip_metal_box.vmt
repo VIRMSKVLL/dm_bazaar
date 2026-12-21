@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$surfaceprop" "metalbox"
+	"$basetexture" "Tools/toolsplayerclip"
+	"$translucent" "1"
+	"%compilenodraw" 1
+	"%playerclip" 1
+}

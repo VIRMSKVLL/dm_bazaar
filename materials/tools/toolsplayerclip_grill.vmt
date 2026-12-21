@@ -1,8 +1,6 @@
 "LightmappedGeneric"
 {
-	// Sound
 	"$surfaceprop" "metalgrate"
-	// Original shader: BaseTimesLightmap
 	"$basetexture" "Tools/toolsplayerclip"
 	"$translucent" "1"
 	"%compilenodraw" 1

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/bazaar/ozan_sign_19"
+	"$surfaceprop" "metal"
+}

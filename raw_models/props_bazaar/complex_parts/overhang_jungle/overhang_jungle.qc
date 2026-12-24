@@ -12,7 +12,7 @@ $scale 1.000000
 
 $body "complex_overhang_jungle_mesh" "complex_overhang_jungle_mesh.SMD"
 
-$collisionmodel "bazaar_complex_metal.011_phys.SMD" {
+$collisionmodel "bazaar_complex_metal.012_phys.SMD" {
     $concave
     $automass
     $maxconvexpieces 10000

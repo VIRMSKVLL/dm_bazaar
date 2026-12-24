@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/bazaar/ozan_sign_neon_7"
+	"$detail" "models/bazaar/ozan_sign_neon_7_detail"
+	"$surfaceprop" "metal"
+	"$detailscale" "1"
+	"$detailblendmode" "5"
+	"$detailblendfactor" "1"
+}
